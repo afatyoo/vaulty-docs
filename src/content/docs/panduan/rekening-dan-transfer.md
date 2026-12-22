@@ -7,6 +7,8 @@ sidebar:
 
 Menu **Rekening** menunjukkan berapa uang yang ada di setiap tempat: bank, e-wallet, tunai, kartu kredit, investasi, dan lainnya. Tersedia di semua paket. Paket **Gratis** boleh punya **2 rekening aktif**.
 
+![Halaman Rekening dengan saldo dan grafik 30 hari tiap rekening](../../../assets/screens/id/accounts.webp)
+
 ## Cara saldo dihitung
 
 Saldo tidak kamu ketik terus-menerus. Vaulty menghitungnya dari catatanmu:
@@ -29,6 +31,8 @@ Kalau kamu sudah lama mencatat, bagian **Metode yang pernah kamu pakai** menawar
 
 Rekening yang sudah dipakai tidak bisa dihapus, hanya **diarsipkan**. Mengganti nama rekening aman: transaksinya ikut berpindah ke nama baru.
 
+![Formulir Tambah rekening](../../../assets/screens/id/accounts-form.webp)
+
 ## Transfer antar rekening
 
 Memindahkan uang dari BCA ke GoPay bukan pemasukan dan bukan pengeluaran, jadi tidak mengubah laporan.
@@ -36,6 +40,8 @@ Memindahkan uang dari BCA ke GoPay bukan pemasukan dan bukan pengeluaran, jadi t
 1. Klik **Transfer**.
 2. Pilih rekening **asal** dan **tujuan**, isi jumlah, tanggal, dan catatan.
 3. Kalau ada biaya admin, isi **Biaya**. Biayanya dicatat sebagai pengeluaran kategori **Biaya Admin** di rekening asal.
+
+![Formulir Transfer antar rekening dengan biaya admin](../../../assets/screens/id/accounts-transfer.webp)
 
 ### Saran transfer
 
@@ -48,6 +54,8 @@ Kalau saldo di Vaulty berbeda dari aplikasi banknya:
 1. Klik **Cocokkan saldo** di kartu rekening.
 2. Ketik saldo yang sebenarnya.
 3. Selisihnya dicatat sebagai **penyesuaian**, bukan sebagai pemasukan atau pengeluaran, jadi laporan tetap bersih.
+
+![Dialog Cocokkan saldo](../../../assets/screens/id/accounts-reconcile.webp)
 
 ## Kartu kredit
 
@@ -62,6 +70,8 @@ Paket **Personal** ke atas bisa menyimpan PDF mutasi dari bank di rekeningnya.
 3. Bulan penuh yang belum punya mutasi ditandai sebagai tombol unggah cepat.
 
 Satu rekening hanya punya satu berkas per bulan. Mengunggah lagi di bulan yang sama menggantikan yang lama.
+
+![Dialog Mutasi dengan daftar PDF per bulan dan bulan yang belum ada](../../../assets/screens/id/accounts-statements.webp)
 
 ## Berbagi per rekening
 

@@ -6,7 +6,8 @@
 // folder repo `vaulty`. Data dummy hanya masuk ke database lokal.
 //
 // Pakai:
-//   VAULTY_REPO=~/claude-project/vaulty node scripts/capture-screens.mjs [id|en|all]
+//   VAULTY_REPO=~/claude-project/vaulty node scripts/capture-screens.mjs [id|en|all] [forms|recapture]
+//   recapture: potret ulang memakai akun demo yang sudah ada.
 //
 // Hasil: src/assets/screens/<bahasa>/<nama>.webp
 import puppeteer from 'puppeteer-core';
@@ -112,7 +113,7 @@ async function seed(browser, lang, tag) {
   const email = d.email.replace('@', `${tag}@`);
   // Sisa data demo dari jalan sebelumnya (nama pengguna pasangan harus unik).
   sql(`UPDATE users SET username=CONCAT('old_', SUBSTRING(id,-12)) WHERE username IN ('${d.partner}','${d.owner}'); DELETE FROM auth_rate_limits;`);
-  const reg = await fetch(`${APP}/api/portal/register`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, name: d.name, password: PASSWORD, plan: 'personal', language: lang }) });
+  const reg = await fetch(`${APP}/api/portal/register`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, name: d.name, password: PASSWORD, plan: 'personal', language: lang, acceptedTerms: true }) });
   if (reg.status !== 201) throw new Error(`register ${reg.status}`);
   const [uid, org] = sql(`SELECT u.id, o.id FROM users u JOIN portal_users p ON p.id=u.portal_user_id JOIN organizations o ON o.owner_user_id=u.id WHERE p.email='${email}'`).split(/\s+/);
   const partnerId = `d0c50000-0000-4000-8000-${String(Date.now()).slice(-12).padStart(12, '0')}`;
@@ -185,6 +186,9 @@ async function seed(browser, lang, tag) {
 }
 
 async function shot(page, lang, name, opts = {}) {
+  // Jangan pernah menyimpan halaman galat sebagai gambar docs. Kalau ini kena,
+  // naikkan GLOBAL_RATE_LIMIT_MAX di backend lokal lalu jalankan lagi.
+  if (await page.evaluate(() => /Terlalu banyak permintaan|Too many requests/i.test(document.body.innerText))) throw new Error(`${name}: kena batas permintaan`);
   const dir = join(process.cwd(), 'src/assets/screens', lang);
   mkdirSync(dir, { recursive: true });
   let buf;
@@ -231,11 +235,10 @@ async function capture(browser, lang, acct) {
   await go('/members', 'members');
   await visit(page, '/subscription');
   // Banner simulasi pembayaran hanya ada di lokal, jangan ikut terpotret.
-  await page.evaluate(() => [...document.querySelectorAll('div')].filter((n) => /simulasi pembayaran|simulation mode/i.test(n.innerText) && n.innerText.length < 120).forEach((n) => { n.style.display = 'none'; }));
+  await page.evaluate(() => [...document.querySelectorAll('div,p')].filter((n) => /simulasi pembayaran|simulation mode/i.test(n.innerText) && n.innerText.length < 120).forEach((n) => { n.style.display = 'none'; }));
   await shot(page, lang, 'subscription', { full: true });
   await visit(page, '/settings');
   await shot(page, lang, 'settings');
-  await shot(page, lang, 'settings-mcp', { selector: '[data-tour="agent-access"]' });
   await page.close();
 }
 
@@ -248,7 +251,7 @@ async function captureOnboarding(browser, lang) {
   await shot(page, lang, 'login');
   await visit(page, '/register');
   await shot(page, lang, 'register');
-  const reg = await fetch(`${APP}/api/portal/register`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, name: d.name, password: PASSWORD, plan: 'personal', language: lang }) });
+  const reg = await fetch(`${APP}/api/portal/register`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, name: d.name, password: PASSWORD, plan: 'personal', language: lang, acceptedTerms: true }) });
   if (reg.status !== 201) { console.log('  ! onboarding: register gagal'); return; }
   await login(page, email);
   await page.evaluate(() => sessionStorage.removeItem('vaulty:onboarding-skipped'));
@@ -292,10 +295,13 @@ try {
   for (const lang of which === 'all' ? ['id', 'en'] : [which]) {
     const store = join(process.cwd(), 'scripts/.demo-accounts.json');
     const saved = existsSync(store) ? JSON.parse(readFileSync(store, 'utf8')) : {};
+    if (process.argv[3] === 'recapture') await capture(browser, lang, saved[lang]);
     if (!process.argv[3]) {
       console.log(`== ${lang}: membuat data dummy`);
       saved[lang] = await seed(browser, lang, `d${Date.now() % 100000}`);
-      writeFileSync(store, JSON.stringify(saved, null, 2));
+      // Baca ulang dulu: bahasa lain bisa sedang dijalankan bersamaan.
+      const latest = existsSync(store) ? JSON.parse(readFileSync(store, 'utf8')) : {};
+      writeFileSync(store, JSON.stringify({ ...latest, [lang]: saved[lang] }, null, 2));
       console.log(`== ${lang}: memotret`);
       await capture(browser, lang, saved[lang]);
     }

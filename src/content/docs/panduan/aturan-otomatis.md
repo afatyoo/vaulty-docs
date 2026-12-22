@@ -9,6 +9,8 @@ Paket **Personal** ke atas. Aturannya ada di **Perencanaan**, tab **Aturan Kateg
 
 ## Aturan lanjutan
 
+![Daftar aturan lanjutan dengan syarat dan aksinya](../../../assets/screens/id/rules-advanced.webp)
+
 Satu aturan punya **syarat** dan **aksi**. Aturan berjalan untuk setiap transaksi baru, dari aplikasi maupun dari agen AI (MCP).
 
 **Syarat** (1 sampai 5, semuanya harus cocok):
@@ -30,6 +32,8 @@ Satu aturan punya **syarat** dan **aksi**. Aturan berjalan untuk setiap transaks
 - **Kirim email ke pemilik dan admin**
 
 Kalau dua aturan mengubah hal yang sama, yang **prioritasnya lebih tinggi** menang. Tag dari semua aturan yang cocok digabung.
+
+![Formulir Aturan baru dengan syarat dan aksi](../../../assets/screens/id/rules-form.webp)
 
 ### Jadikan transfer
 

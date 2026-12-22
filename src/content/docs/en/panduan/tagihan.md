@@ -29,11 +29,15 @@ The four cards at the top show **Total Bills**, **Paid**, **Unpaid**, and **Over
 
 ## Bills we found
 
+![Bills we found section with the Accept and Dismiss buttons](../../../../assets/screens/en/bills-suggestions.webp)
+
 When your spending looks like a recurring bill (at least 3 times in different months, 25 to 35 days apart, similar amounts), Vaulty offers it in the **Bills we found** panel. Click **Accept** to make it a bill, or **Dismiss** so it is not suggested again. **Find bills** checks again right now; Vaulty also checks by itself every 6 hours.
 
 Once accepted, matching expenses from the last 40 days are recorded as that month's payment. If the price goes up and the last two payments are already at the new price, a detected bill is updated automatically, while a bill you created yourself only gets a notice with the choice **Use the new price** or **Keep it**.
 
 ## Bill calendar in your calendar app
+
+![Bill calendar card with the create link button](../../../../assets/screens/en/bills-calendar.webp)
 
 Click **Create calendar link**, then add it to Google Calendar, Apple Calendar, or Outlook with "add calendar from URL". Your active bills show up in the calendar, from 2 months back to 12 months ahead. Paid months get a check mark, and unpaid bills get a reminder the day before.
 

@@ -7,6 +7,8 @@ sidebar:
 
 Menu **Dokumen** (paket **Personal** ke atas) menyimpan berkas penting keluarga di satu tempat: polis asuransi, BPKB atau STNK, sertifikat, kartu garansi, dan sejenisnya.
 
+![Halaman Dokumen keluarga dengan penanda dokumen yang hampir habis masa berlakunya](../../../assets/screens/id/documents.webp)
+
 ## Mengunggah dokumen
 
 1. Klik **Unggah dokumen**.
@@ -15,6 +17,8 @@ Menu **Dokumen** (paket **Personal** ke atas) menyimpan berkas penting keluarga 
 4. Kalau mau, **hubungkan** ke sebuah aset (di Kekayaan bersih) atau tagihan.
 
 Satu organisasi bisa menyimpan hingga **200 dokumen**.
+
+![Formulir Unggah dokumen](../../../assets/screens/id/documents-form.webp)
 
 ## Pengingat
 

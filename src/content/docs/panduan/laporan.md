@@ -27,4 +27,6 @@ Bahasa laporan mengikuti bahasa yang sedang kamu pakai di aplikasi: Indonesia at
 
 ## Merchant paling sering
 
+![Kartu Merchant paling sering](../../../assets/screens/id/reports-merchants.webp)
+
 Laporan menampilkan kartu **Merchant paling sering**. Sekitar 70 merchant dikenali dari kata kunci pada nama transaksi, dan masing-masing diberi lencana berisi inisial dalam warna mereknya (Vaulty tidak mengunduh logo dari internet). Transaksi yang **dikecualikan dari laporan** tidak ikut dihitung.

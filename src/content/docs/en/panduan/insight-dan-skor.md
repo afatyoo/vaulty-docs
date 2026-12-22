@@ -69,6 +69,8 @@ An AI agent connected through MCP can also read this score with the `get_financi
 
 ## Insights for you (Personal and above)
 
+![Insights for you card](../../../../assets/screens/en/insights-smart.webp)
+
 Besides the Insights page, Vaulty checks your own data and tells you what deserves attention. The **Insights for you** card on the Dashboard shows up to 3, and new insights also arrive as notifications. Click **X** to dismiss one; it does not come back that month. **Check again** recalculates right now, and Vaulty also checks every 6 hours.
 
 What it checks:

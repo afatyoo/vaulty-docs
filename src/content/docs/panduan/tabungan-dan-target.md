@@ -39,9 +39,13 @@ Tiap target menampilkan progres, **Waktu Tersisa**, dan **Perlu/Bulan**: berapa 
 
 ## Sisihkan rutin ke target (Personal ke atas)
 
+![Bagian Sisihkan rutin pada sebuah target](../../../assets/screens/id/targets-allocation.webp)
+
 Di kartu target, **Sisihkan rutin** mengatur jumlah tetap yang disisihkan tiap bulan pada tanggal tertentu, atau tiap kali gaji masuk. Pada hari itu Vaulty mengingatkanmu, lalu kamu klik **Sudah disisihkan** dan sebuah transfer ke rekening target tercatat. Mode **otomatis** hanya untuk yang memakai autodebet, karena Vaulty mencatat uang dan tidak memindahkannya.
 
 ## Target bersama (Family)
+
+![Kartu target bersama dengan setoran dan janji tiap anggota](../../../assets/screens/id/targets-shared.webp)
 
 Hubungkan target ke sebuah rekening, lalu anggota keluarga bisa membuat **janji setoran**: berapa dan paling lambat kapan. Janji **ditepati** kalau anggota itu mencatat transfer ke rekening target antara 31 hari sebelum sampai 7 hari sesudah jatuh tempo, dengan selisih jumlah paling besar 1%. Lewat 7 hari tanpa transfer, janji ditandai **lewat waktu**. Panel target menampilkan progres tiap anggota.
 

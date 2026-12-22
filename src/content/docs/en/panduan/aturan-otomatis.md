@@ -9,6 +9,8 @@ sidebar:
 
 ## Advanced rules
 
+![List of advanced rules with their conditions and actions](../../../../assets/screens/en/rules-advanced.webp)
+
 A rule has **conditions** and **actions**. It runs for every new transaction, from the app or from an AI agent (MCP).
 
 **Conditions** (1 to 5, all must match):
@@ -30,6 +32,8 @@ A rule has **conditions** and **actions**. It runs for every new transaction, fr
 - **Email owners and admins**
 
 When two rules change the same thing, the one with the **higher priority** wins. Tags from all matching rules are combined.
+
+![New rule form with conditions and actions](../../../../assets/screens/en/rules-form.webp)
 
 ### Record as transfer
 

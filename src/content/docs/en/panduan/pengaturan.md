@@ -15,9 +15,13 @@ Enter your current password, then the new one twice (at least 12 characters with
 
 ## Two-step verification (Personal and above)
 
+![Two-step verification and Passkey section in Settings](../../../../assets/screens/en/settings-security.webp)
+
 Click **Enable 2FA**, scan the QR code with an authenticator app (the account is named "Vaulty"), enter the 6-digit code, and **keep the recovery codes** somewhere safe. From then on every sign-in needs a code from the app.
 
 ## Devices and sessions
+
+![Devices and sessions section with login activity](../../../../assets/screens/en/settings-sessions.webp)
 
 The list of devices currently signed in. Click the sign-out icon next to a device you do not recognize to remove it.
 
@@ -32,6 +36,8 @@ The **Install app** card helps you add Vaulty to your phone's home screen or you
 Create a token to connect an AI assistant. The full guide is in [Connecting an AI agent](/en/agen-ai/menyambungkan-mcp/).
 
 ## Email notifications (Personal and above)
+
+![Email notifications section in Settings](../../../../assets/screens/en/settings-notifications.webp)
 
 Set a destination address, then turn on **Send email** for bill due dates, budgets nearly used up, and debt installments (how many days ahead and the budget threshold can be set here too).
 
@@ -48,6 +54,8 @@ The **Send Test Email** button confirms your SMTP setup works, and **Check Now**
 
 ## Passkeys (all plans)
 
+![Add passkey dialog](../../../../assets/screens/en/settings-passkey.webp)
+
 Under **Two-step verification** there is **Passkey**: sign in with your fingerprint, Face ID, or device PIN without typing a password.
 
 1. Click **Add passkey**, name the device, and enter your **current password**.
@@ -62,6 +70,8 @@ Under **Devices and sessions** there is a **Login history** for the last 90 days
 
 ## Notifications on this device
 
+![Add to home screen section with the device notification switch](../../../../assets/screens/en/settings-device.webp)
+
 On the **Install app** card there is a **Notifications on this device** switch. When on, the same notifications as the bell in the app (bills due, budgets running out, insights, goals) also appear on your device even when Vaulty is closed. They only contain a short title and message. The switch is per device. On iPhone and iPad, add Vaulty to your Home Screen first, then open it from that icon. If the switch cannot be turned on, push notifications are not enabled on the server yet or notification permission was denied on your device.
 
 ## Summary email (Personal and above)
@@ -70,8 +80,12 @@ Under **Email notifications**, choose **Summary email**: **Off** (default), **We
 
 ## Data backup
 
+![Data backup section with the download button](../../../../assets/screens/en/settings-backup.webp)
+
 Owners and admins can open the backup section and download everything as one JSON file. It contains transactions, accounts, budgets, bills, savings, debts, and other records your plan can open. Uploaded files are not included, download them as a ZIP from the Documents page. The backup is not encrypted, so keep it somewhere safe.
 
 ## Support access
+
+![Support access section in Settings](../../../../assets/screens/en/settings-support.webp)
 
 The Vaulty team cannot open your financial records without permission. When there is a request, the organization owner gets a notification and can allow or deny it in the support access section. Access is read only, limited to 15 to 60 minutes, and does not open uploaded files. You can see which sections were opened and stop the access at any time.

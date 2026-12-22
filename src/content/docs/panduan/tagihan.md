@@ -29,11 +29,15 @@ Empat kartu di atas menunjukkan **Total Tagihan**, **Sudah Dibayar**, **Belum Di
 
 ## Tagihan yang kami temukan
 
+![Bagian Tagihan yang kami temukan dengan tombol Terima dan Abaikan](../../../assets/screens/id/bills-suggestions.webp)
+
 Kalau pola pengeluaranmu terlihat seperti tagihan rutin (muncul minimal 3 kali di bulan berbeda, jarak 25 sampai 35 hari, jumlah mirip), Vaulty menawarkannya di panel **Tagihan yang kami temukan**. Klik **Terima** untuk menjadikannya tagihan, atau **Abaikan** supaya tidak disarankan lagi. Tombol **Cari tagihan** memeriksa ulang sekarang; selain itu Vaulty memeriksa sendiri tiap 6 jam.
 
 Setelah diterima, pengeluaran 40 hari terakhir yang cocok otomatis dicatat sebagai pembayaran bulannya. Kalau harganya naik dan dua pembayaran terakhir sudah di harga baru, tagihan hasil deteksi langsung diperbarui, sedangkan tagihan yang kamu buat sendiri hanya diberi pemberitahuan dengan pilihan **Pakai harga baru** atau **Biarkan**.
 
 ## Kalender tagihan di aplikasi kalender
+
+![Kartu Kalender tagihan dengan tombol buat link](../../../assets/screens/id/bills-calendar.webp)
 
 Klik **Buat link kalender**, lalu tambahkan link itu ke Google Calendar, Apple Calendar, atau Outlook lewat "tambah kalender dari URL". Tagihan aktifmu tampil di kalender, dari 2 bulan lalu sampai 12 bulan ke depan. Bulan yang sudah lunas diberi centang, dan tagihan yang belum lunas mendapat pengingat sehari sebelumnya.
 

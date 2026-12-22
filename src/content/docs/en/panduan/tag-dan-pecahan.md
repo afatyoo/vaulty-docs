@@ -15,6 +15,8 @@ Tags group transactions **across categories**, for example "Bali trip" or "Renov
 
 The **Tags** menu (analysis section) shows total income, expenses, and the difference per tag. Those totals leave out transactions in accounts that are restricted for you.
 
+![Tags page with totals per tag](../../../../assets/screens/en/tags.webp)
+
 ## Splitting an expense
 
 One supermarket receipt often mixes food, cleaning supplies, and entertainment. Split it so each part lands in the right category.
@@ -26,3 +28,5 @@ One supermarket receipt often mixes food, cleaning supplies, and entertainment. 
 The original expense is **replaced** by its parts, and the original goes to the **trash**. That is why reports, budgets, and the dashboard never count it twice. The parts can be **merged back**; the category follows the largest part.
 
 An expense linked to a bill or to savings cannot be split.
+
+![Split expense dialog with one receipt divided into two categories](../../../../assets/screens/en/expense-split.webp)

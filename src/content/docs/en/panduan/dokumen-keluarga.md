@@ -7,6 +7,8 @@ sidebar:
 
 The **Documents** menu (**Personal** plan and above) keeps your family's important files in one place: insurance policies, vehicle papers, certificates, warranty cards, and the like.
 
+![Family documents page with a notice for a document about to expire](../../../../assets/screens/en/documents.webp)
+
 ## Upload a document
 
 1. Click **Upload document**.
@@ -15,6 +17,8 @@ The **Documents** menu (**Personal** plan and above) keeps your family's importa
 4. Optionally **link** it to an asset (in Net worth) or a bill.
 
 An organization can keep up to **200 documents**.
+
+![Upload document form](../../../../assets/screens/en/documents-form.webp)
 
 ## Reminders
 

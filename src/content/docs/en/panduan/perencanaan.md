@@ -42,6 +42,8 @@ Net worth is worked out from your account balances, the assets you record, **cry
 
 ## Loan simulator
 
+![Loan simulator dialog with the payment schedule](../../../../assets/screens/en/planning-loan.webp)
+
 On the **Debts & Receivables** tab, the **Loan simulator** button opens a calculator, and the **Simulate** button on each debt opens it with the remaining principal and rate already filled in.
 
 1. Enter the **remaining principal**, **yearly interest**, and the **term** in months.

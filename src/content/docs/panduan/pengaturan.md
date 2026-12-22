@@ -15,9 +15,13 @@ Isi password saat ini, lalu password baru dua kali (minimal 12 karakter dengan h
 
 ## Verifikasi dua langkah (Personal ke atas)
 
+![Bagian Verifikasi dua langkah dan Passkey di Pengaturan](../../../assets/screens/id/settings-security.webp)
+
 Klik **Aktifkan TFA**, pindai kode QR dengan aplikasi authenticator (nama akunnya "Vaulty"), masukkan kode 6 digit, lalu **simpan kode pemulihan** di tempat aman. Setelah itu setiap masuk butuh kode dari aplikasi.
 
 ## Perangkat dan sesi
+
+![Bagian Perangkat dan Sesi dengan aktivitas login](../../../assets/screens/id/settings-sessions.webp)
 
 Daftar perangkat yang sedang masuk. Klik ikon keluar di samping perangkat yang tidak kamu kenali untuk mengeluarkannya.
 
@@ -32,6 +36,8 @@ Kartu **Pasang aplikasi** membantu menambahkan Vaulty ke layar utama ponsel atau
 Buat token untuk menyambungkan asisten AI. Panduan lengkapnya ada di [Menyambungkan agen AI](/agen-ai/menyambungkan-mcp/).
 
 ## Notifikasi Email (Personal ke atas)
+
+![Bagian Notifikasi Email di Pengaturan](../../../assets/screens/id/settings-notifications.webp)
 
 Atur alamat tujuan, lalu nyalakan **Kirim email** untuk pengingat tagihan jatuh tempo, anggaran hampir habis, dan cicilan utang (berapa hari sebelumnya dan ambang anggaran bisa diatur di sini juga).
 
@@ -48,6 +54,8 @@ Tombol **Kirim Email Test** memastikan pengaturan SMTP-nya benar, dan **Periksa 
 
 ## Passkey (semua paket)
 
+![Dialog Tambah passkey](../../../assets/screens/id/settings-passkey.webp)
+
 Di bagian **Verifikasi dua langkah** ada **Passkey**: masuk dengan sidik jari, Face ID, atau PIN perangkat tanpa mengetik kata sandi.
 
 1. Klik **Tambah passkey**, beri nama perangkatnya, dan masukkan **kata sandi saat ini**.
@@ -62,6 +70,8 @@ Di **Perangkat dan sesi** ada **Riwayat login** selama 90 hari terakhir, termasu
 
 ## Notifikasi di perangkat ini
 
+![Bagian pasang di layar utama dengan sakelar notifikasi perangkat](../../../assets/screens/id/settings-device.webp)
+
 Di kartu **Pasang aplikasi** ada sakelar **Notifikasi di perangkat ini**. Kalau dinyalakan, notifikasi yang sama dengan lonceng di aplikasi (tagihan jatuh tempo, anggaran hampir habis, insight, target) juga muncul di perangkatmu walau Vaulty tidak dibuka. Isinya hanya judul dan pesan singkat. Sakelarnya per perangkat. Di iPhone dan iPad, pasang Vaulty ke layar utama dulu, lalu buka dari ikon itu. Kalau sakelarnya tidak bisa dinyalakan, berarti notifikasi push belum diaktifkan di server atau izin notifikasi di perangkatmu ditolak.
 
 ## Ringkasan email (Personal ke atas)
@@ -70,8 +80,12 @@ Di **Notifikasi Email**, pilih **Ringkasan email**: **Mati** (bawaan), **Minggua
 
 ## Backup data
 
+![Bagian Backup data dengan tombol unduh](../../../assets/screens/id/settings-backup.webp)
+
 Pemilik dan admin bisa membuka **Backup data**, lalu klik **Unduh backup (JSON)**. Berkasnya memuat transaksi, rekening, anggaran, tagihan, tabungan, utang, dan catatan lain yang bisa kamu buka di paketmu. Berkas unggahan tidak ikut, unduh sebagai ZIP dari halaman Dokumen. Backup ini tidak dienkripsi, jadi simpan di tempat yang aman.
 
 ## Akses dukungan
+
+![Bagian Akses dukungan di Pengaturan](../../../assets/screens/id/settings-support.webp)
 
 Tim Vaulty tidak bisa membuka catatan keuanganmu tanpa izin. Kalau ada permintaan, pemilik organisasi mendapat notifikasi dan bisa memilih **Izinkan** atau **Tolak** di **Akses dukungan**. Aksesnya hanya baca, dibatasi 15 sampai 60 menit, dan tidak membuka berkas unggahan. Kamu bisa melihat bagian yang dibuka, dan mengakhirinya lewat **Hentikan akses**.

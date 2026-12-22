@@ -42,6 +42,8 @@ Kekayaan bersih dihitung dari saldo rekening, aset yang kamu catat, **kripto**, 
 
 ## Simulasi cicilan
 
+![Dialog Simulasi cicilan dengan jadwal angsuran](../../../assets/screens/id/planning-loan.webp)
+
 Di tab **Utang & Piutang**, tombol **Simulasi cicilan** membuka kalkulator, dan tombol **Simulasi** di setiap utang membukanya dengan sisa pokok dan bunga yang sudah terisi.
 
 1. Isi **sisa pokok**, **bunga per tahun**, dan **lama cicilan** dalam bulan.

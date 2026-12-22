@@ -15,6 +15,8 @@ Tag mengelompokkan transaksi **lintas kategori**, misalnya "Liburan Bali" atau "
 
 Menu **Tag** (bagian analisis) menampilkan total pemasukan, pengeluaran, dan selisih per tag. Total itu tidak menghitung transaksi di rekening yang dibatasi untuk kamu.
 
+![Halaman Tag dengan total per tag](../../../assets/screens/id/tags.webp)
+
 ## Memecah pengeluaran
 
 Satu struk supermarket sering berisi makanan, kebersihan, dan hiburan sekaligus. Pecah supaya tiap bagian masuk kategori yang benar.
@@ -26,3 +28,5 @@ Satu struk supermarket sering berisi makanan, kebersihan, dan hiburan sekaligus.
 Pengeluaran asal **diganti** oleh bagian-bagiannya, dan yang asal masuk **tong sampah**. Karena itu laporan, anggaran, dan dashboard tidak menghitung dua kali. Bagian-bagian itu bisa **digabung kembali**; kategorinya mengikuti bagian terbesar.
 
 Pengeluaran yang terhubung ke tagihan atau tabungan tidak bisa dipecah.
+
+![Dialog Pecah pengeluaran dengan satu struk dibagi ke dua kategori](../../../assets/screens/id/expense-split.webp)

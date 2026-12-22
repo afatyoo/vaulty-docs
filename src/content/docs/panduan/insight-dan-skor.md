@@ -69,6 +69,8 @@ Agen AI yang tersambung lewat MCP juga bisa membaca skor ini dengan alat `get_fi
 
 ## Insight untuk kamu (Personal ke atas)
 
+![Kartu Insight untuk kamu](../../../assets/screens/id/insights-smart.webp)
+
 Selain halaman Insight, Vaulty memeriksa datamu sendiri dan memberi tahu hal yang perlu diperhatikan. Kartu **Insight untuk kamu** di Dashboard menampilkan paling banyak 3, dan insight baru juga masuk ke notifikasi. Klik **X** untuk mengabaikan satu insight; insight itu tidak muncul lagi bulan itu. **Periksa ulang** menghitung ulang sekarang, dan Vaulty juga memeriksa tiap 6 jam.
 
 Yang diperiksa:

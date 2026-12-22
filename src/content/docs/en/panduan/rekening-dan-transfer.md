@@ -7,6 +7,8 @@ sidebar:
 
 The **Accounts** menu shows how much money sits in each place: bank, e-wallet, cash, credit card, investments, and more. It is available on every plan. The **Free** plan allows **2 active accounts**.
 
+![Accounts page with the balance and 30 day chart of each account](../../../../assets/screens/en/accounts.webp)
+
 ## How the balance is worked out
 
 You do not keep typing the balance. Vaulty calculates it from your records:
@@ -29,6 +31,8 @@ If you have been recording for a while, **Methods you have used** offers a **Mak
 
 An account that has been used cannot be deleted, only **archived**. Renaming an account is safe: its transactions follow the new name.
 
+![Add account form](../../../../assets/screens/en/accounts-form.webp)
+
 ## Transfers between accounts
 
 Moving money from BCA to GoPay is neither income nor an expense, so it does not change your reports.
@@ -36,6 +40,8 @@ Moving money from BCA to GoPay is neither income nor an expense, so it does not 
 1. Click **Transfer**.
 2. Pick the **from** and **to** accounts, then fill in the amount, date, and note.
 3. If there is an admin fee, fill in **Fee**. It is recorded as an expense in the category **Biaya Admin** on the source account.
+
+![Transfer between accounts form with an admin fee](../../../../assets/screens/en/accounts-transfer.webp)
 
 ### Transfer suggestions
 
@@ -48,6 +54,8 @@ If the balance in Vaulty differs from your bank app:
 1. Click **Match balance** on the account card.
 2. Type the real balance.
 3. The difference is recorded as an **adjustment**, not as income or an expense, so your reports stay clean.
+
+![Match balance dialog](../../../../assets/screens/en/accounts-reconcile.webp)
 
 ## Credit cards
 
@@ -62,6 +70,8 @@ The **Personal** plan and above can keep the bank's PDF statements on each accou
 3. Full months without a statement are shown as quick upload buttons.
 
 An account keeps one file per month. Uploading again for the same month replaces the old one.
+
+![Statements dialog with monthly PDFs and the missing month](../../../../assets/screens/en/accounts-statements.webp)
 
 ## Sharing per account
 

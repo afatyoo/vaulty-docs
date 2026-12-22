@@ -39,9 +39,13 @@ Each goal shows progress, **Remaining Time**, and **Needed per Month**: how much
 
 ## Recurring set-aside for a goal (Personal and above)
 
+![Regular set aside section on a goal](../../../../assets/screens/en/targets-allocation.webp)
+
 On a goal card, **Recurring set-aside** sets a fixed amount to put aside each month on a chosen day, or every time your salary arrives. On that day Vaulty reminds you, then you click **Set aside** and a transfer to the goal's account is recorded. The **automatic** mode is only for people who use auto-debit, because Vaulty records money and does not move it.
 
 ## Shared goals (Family)
+
+![Shared goal card with the contributions and pledges of each member](../../../../assets/screens/en/targets-shared.webp)
 
 Link a goal to an account, and family members can make **pledges**: how much and by when. A pledge is **kept** when that member records a transfer to the goal's account between 31 days before and 7 days after the due date, with an amount within 1%. After 7 days without a transfer, the pledge is marked **overdue**. The goal panel shows each member's progress.
 

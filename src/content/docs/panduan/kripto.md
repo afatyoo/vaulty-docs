@@ -7,6 +7,8 @@ sidebar:
 
 Menu **Kripto** (paket **Personal** ke atas) menunjukkan harga pasar, grafik, dan nilai kripto yang kamu catat. Vaulty hanya **mencatat dan menampilkan nilai**. Tidak ada sambungan ke dompet atau exchange, dan Vaulty tidak memberi saran beli atau jual.
 
+![Halaman Kripto dengan grafik Bitcoin dan daftar pasar](../../../assets/screens/id/crypto.webp)
+
 ## Pasar dan grafik
 
 - **Daftar pasar** di kanan memuat 20 koin: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, dan ATOM. Gunakan kotak cari untuk menyaringnya, lalu klik koin untuk melihat grafiknya.
@@ -23,6 +25,8 @@ Harga diambil dari **Indodax** dalam rupiah, lalu dikonversi ke mata uang tampil
 3. Simpan.
 
 Setiap aset tampil sebagai kartu dengan nilai terkini, jumlah koin, untung atau rugi dibanding harga belimu, dan grafik kecil 7 hari. Isi harga beli kalau kamu ingin untung atau rugi dihitung. Kosongkan kalau tidak tahu. Paling banyak 50 aset.
+
+![Formulir Tambah aset kripto](../../../assets/screens/id/crypto-form.webp)
 
 ## Grafik portofolio
 

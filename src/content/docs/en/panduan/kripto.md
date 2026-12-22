@@ -7,6 +7,8 @@ sidebar:
 
 The **Crypto** menu (**Personal** plan and above) shows market prices, charts, and the value of the crypto you record. Vaulty only **records and shows values**. It has no wallet or exchange connection and gives no buy or sell advice.
 
+![Crypto page with the Bitcoin chart and market list](../../../../assets/screens/en/crypto.webp)
+
 ## Market and charts
 
 - The **market list** on the right has 20 coins: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, and ATOM. Use the search box to filter, then click a coin to see its chart.
@@ -23,6 +25,8 @@ Prices come from **Indodax** in rupiah and are converted to your display currenc
 3. Save.
 
 Each asset appears as a card with its current value, the number of coins, profit or loss against your buy price, and a small 7 day chart. Enter a buy price if you want profit or loss calculated, and leave it empty if you do not know it. Up to 50 assets.
+
+![Add crypto asset form](../../../../assets/screens/en/crypto-form.webp)
 
 ## Portfolio chart
 
