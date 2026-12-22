@@ -26,6 +26,7 @@ sidebar:
 - **Passkey.** Masuk dengan sidik jari, Face ID, atau PIN perangkat.
 - **Riwayat login 90 hari** dan email peringatan saat ada masuk dari perangkat baru.
 - **Ringkasan email** mingguan atau bulanan (Personal ke atas).
+- **Notifikasi push di perangkat.** Pengingat tagihan, anggaran, dan insight bisa muncul di HP atau laptop walau Vaulty tidak dibuka, di semua paket. Nyalakan di Pengaturan, bagian Pasang di layar utama. Di iPhone dan iPad, pasang Vaulty ke layar utama dulu.
 - **Lencana merchant** dan kartu **Merchant paling sering** di Laporan.
 - **Akses dukungan dengan izinmu.** Kalau kamu minta bantuan, tim Vaulty bisa meminta izin melihat datamu. Hanya pemilik organisasi yang bisa mengizinkan, lewat Pengaturan. Aksesnya hanya baca, paling lama 60 menit, bisa dihentikan kapan saja, dan kamu bisa melihat bagian mana yang dibuka. Berkas unggahan tetap tertutup.
 - **Unduh backup dari Pengaturan.** Pemilik dan admin bisa mengunduh seluruh catatan dalam satu berkas JSON, di semua paket.

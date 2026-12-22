@@ -26,6 +26,7 @@ sidebar:
 - **Passkeys.** Sign in with your fingerprint, Face ID, or device PIN.
 - **90 day login history** and a warning email when someone signs in from a new device.
 - **Summary email** weekly or monthly (Personal and above).
+- **Push notifications on your device.** Bill, budget, and insight reminders can appear on your phone or laptop even when Vaulty is closed, on every plan. Turn them on in Settings, in the section for adding Vaulty to your home screen. On iPhone and iPad, add Vaulty to your Home Screen first.
 - **Merchant badges** and a **Most frequent merchants** card in Reports.
 - **Support access with your permission.** When you ask for help, the Vaulty team can request permission to see your data. Only the organization owner can allow it, in Settings. Access is read only, lasts at most 60 minutes, can be stopped at any time, and you can see which sections were opened. Uploaded files stay closed.
 - **Download a backup from Settings.** Owners and admins can download all records in one JSON file, on every plan.
