@@ -13,6 +13,8 @@ Buka **Pengaturan** dari ikon roda gigi di sisi kiri atau menu akun. Tiap bagian
 
 Isi password saat ini, lalu password baru dua kali (minimal 12 karakter dengan huruf besar, huruf kecil, dan angka). Perangkat lain otomatis keluar, perangkat ini tetap masuk.
 
+**Akun yang dibuat lewat Google** tidak punya kata sandi. Klik **Konfirmasi lewat Google**, pilih akun Google yang sama, lalu buat kata sandi pertamamu. Konfirmasinya berlaku 5 menit, dan dipakai juga untuk passkey dan verifikasi dua langkah.
+
 ## Verifikasi dua langkah (Personal ke atas)
 
 ![Bagian Verifikasi dua langkah dan Passkey di Pengaturan](../../../assets/screens/id/settings-security.webp)
@@ -58,11 +60,11 @@ Tombol **Kirim Email Test** memastikan pengaturan SMTP-nya benar, dan **Periksa 
 
 Di bagian **Verifikasi dua langkah** ada **Passkey**: masuk dengan sidik jari, Face ID, atau PIN perangkat tanpa mengetik kata sandi.
 
-1. Klik **Tambah passkey**, beri nama perangkatnya, dan masukkan **kata sandi saat ini**.
+1. Klik **Tambah passkey**, beri nama perangkatnya, dan masukkan **kata sandi saat ini**. Kalau akunmu dibuat lewat Google, klik **Konfirmasi lewat Google** sebagai gantinya.
 2. Ikuti perintah dari perangkatmu (sidik jari, Face ID, atau PIN).
 3. Lain kali, klik **Masuk dengan passkey** di halaman masuk.
 
-Masuk dengan passkey mewajibkan sidik jari, Face ID, atau PIN, jadi sudah mencakup dua faktor dan tidak meminta kode 2FA lagi. Kata sandi, Google, dan 2FA tetap bisa dipakai. Vaulty hanya menyimpan kunci publik; sidik jarimu tidak pernah keluar dari perangkat. Satu akun boleh punya sampai 10 passkey, dan menghapus atau menambahnya selalu meminta kata sandi.
+Masuk dengan passkey mewajibkan sidik jari, Face ID, atau PIN, jadi sudah mencakup dua faktor dan tidak meminta kode 2FA lagi. Kata sandi, Google, dan 2FA tetap bisa dipakai. Vaulty hanya menyimpan kunci publik; sidik jarimu tidak pernah keluar dari perangkat. Satu akun boleh punya sampai 10 passkey, dan menghapus atau menambahnya selalu meminta kata sandi atau konfirmasi lewat Google.
 
 ## Riwayat login
 

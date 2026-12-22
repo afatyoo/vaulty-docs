@@ -42,6 +42,7 @@ sidebar:
 
 **Diperbaiki**
 - **Anggota dengan rekening terbatas** tidak lagi melihat insight yang menjumlahkan semua rekening, dan total per tag tidak menghitung rekening yang dibatasi.
+- **Akun Google bisa menambah passkey.** Sebelumnya akun yang dibuat lewat Google diminta kata sandi yang tidak pernah ada saat menambah passkey, mengatur verifikasi dua langkah, atau mengganti password. Sekarang cukup konfirmasi lewat akun Google yang sama.
 
 ## 19 November 2026
 

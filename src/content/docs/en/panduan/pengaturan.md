@@ -13,6 +13,8 @@ Open **Settings** from the gear icon on the left or the account menu. Each secti
 
 Enter your current password, then the new one twice (at least 12 characters with an uppercase letter, a lowercase letter, and a number). Other devices are signed out automatically, this device stays signed in.
 
+**Accounts created with Google** have no password. Click **Confirm with Google**, pick the same Google account, then create your first password. The confirmation is valid for 5 minutes and also covers passkeys and two-step verification.
+
 ## Two-step verification (Personal and above)
 
 ![Two-step verification and Passkey section in Settings](../../../../assets/screens/en/settings-security.webp)
@@ -58,11 +60,11 @@ The **Send Test Email** button confirms your SMTP setup works, and **Check Now**
 
 Under **Two-step verification** there is **Passkey**: sign in with your fingerprint, Face ID, or device PIN without typing a password.
 
-1. Click **Add passkey**, name the device, and enter your **current password**.
+1. Click **Add passkey**, name the device, and enter your **current password**. If your account was created with Google, click **Confirm with Google** instead.
 2. Follow your device's prompt (fingerprint, Face ID, or PIN).
 3. Next time, click **Sign in with a passkey** on the sign-in page.
 
-Signing in with a passkey requires your fingerprint, Face ID, or PIN, so it already covers two factors and does not ask for a 2FA code. Your password, Google, and 2FA keep working. Vaulty only stores the public key; your fingerprint never leaves your device. One account can have up to 10 passkeys, and adding or removing one always asks for your password.
+Signing in with a passkey requires your fingerprint, Face ID, or PIN, so it already covers two factors and does not ask for a 2FA code. Your password, Google, and 2FA keep working. Vaulty only stores the public key; your fingerprint never leaves your device. One account can have up to 10 passkeys, and adding or removing one always asks for your password or a Google confirmation.
 
 ## Login history
 

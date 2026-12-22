@@ -42,6 +42,7 @@ sidebar:
 
 **Fixed**
 - **Members with restricted accounts** no longer see insights that add up all accounts, and tag totals no longer count restricted accounts.
+- **Google accounts can add a passkey.** Before, accounts created with Google were asked for a password they never had when adding a passkey, setting up two-step verification, or changing the password. Now you confirm with the same Google account instead.
 
 ## November 19, 2026
 
