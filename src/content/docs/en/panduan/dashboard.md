@@ -11,7 +11,7 @@ The dashboard is the first page after you sign in. It summarizes your finances f
 
 ## What is on this page
 
-- **Balance in your accounts:** the total of your bank, e-wallet, and cash accounts once you have accounts (the same figure as the Forecast and Net worth). Without accounts, or when you look at a past month, it is income minus expenses. **Total Income** and **Total Expenses** sit below it.
+- **Balance in your accounts:** the total of your bank, e-wallet, and cash accounts once you have accounts (the same figure as the Forecast and Net worth). Below it you still see **Balance from all records**, which is all income minus all expenses. Without accounts, or when you look at a past month, it is income minus expenses. **Total Income** and **Total Expenses** sit below it.
 - **Cash flow:** income and expense bars per month, to see the trend over recent months.
 - **Net worth** (Personal and above): one figure with a 30 day chart, and a breakdown of assets (accounts, crypto, other assets, receivables) and liabilities (credit cards, debts). On the Free plan this card is replaced by **Total Savings**.
 - **Upcoming bills:** recurring bills about to fall due, nearest first (up to 3).

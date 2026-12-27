@@ -31,6 +31,10 @@ Kalau kamu sudah lama mencatat, bagian **Metode yang pernah kamu pakai** menawar
 
 Rekening yang sudah dipakai tidak bisa dihapus, hanya **diarsipkan**. Mengganti nama rekening aman: transaksinya ikut berpindah ke nama baru.
 
+### Rekening utama
+
+Rekening utama terpilih otomatis saat kamu mencatat setoran atau penarikan di menu **Tabungan**. Awalnya rekening uang tunai yang paling atas. Untuk menggantinya, klik **Jadikan utama** di kartu rekening lain. Kartu kredit dan rekening investasi tidak bisa jadi rekening utama.
+
 ![Formulir Tambah rekening](../../../assets/screens/id/accounts-form.webp)
 
 ## Transfer antar rekening

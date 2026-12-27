@@ -5,6 +5,15 @@ sidebar:
   order: 4
 ---
 
+## December 28, 2026
+
+**New**
+- **Main account.** Choose the account used automatically when you record savings, with the **Make main** button on the Accounts page.
+
+**Fixed**
+- **Savings withdrawals now reach your account balance.** When you record a deposit or withdrawal you can choose the account. Before this, the account balance did not change. For older entries, click the pencil icon, choose the account, and save.
+- **Your earlier balance no longer disappears from the Dashboard** after you add your first account. **Balance from all records** stays below the account balance.
+
 ## December 22, 2026
 
 **New**

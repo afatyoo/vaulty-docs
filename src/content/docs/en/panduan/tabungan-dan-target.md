@@ -15,13 +15,16 @@ Two menus that work as a pair: **Savings** for recording money saved or invested
 2. Choose the **Date** and **Type** (**Savings** or **Investments**).
 3. Enter the **Savings Name**, for example "Emergency Fund" or "Mutual Fund". If that name was used before, it shows up as a suggestion under the field, so you don't have to retype it and it doesn't get recorded as a separate account over a spelling difference.
 4. Enter a **Deposit** for money going in, or a **Withdrawal** for money taken out. Thousand separators appear automatically as you type, so large amounts stay easy to read.
-5. Click **Add**.
+5. If you have accounts, choose an **Account**. A deposit lowers that account's balance, a withdrawal raises it. Your main account is picked automatically and you can change it.
+6. Click **Add**.
 
 ![Add Savings form](../../../../assets/screens/en/savings-form.webp)
 
 Each account's balance is deposits minus withdrawals, shown on the cards above the list. A withdrawal cannot be larger than the account's balance. If it is, Vaulty rejects the entry and shows the available balance, so an account balance never goes below zero.
 
-Money you withdraw from savings or investments goes into your wallet balance, but it is **not counted as income**. Total Income, the cash flow chart, and the financial health score only count money that is genuinely new, like salary or a bonus.
+Older entries made before you could choose an account do not count toward an account balance. Click the pencil icon on the entry, choose the account, and save.
+
+Money you withdraw from savings or investments goes into the balance of the account you choose, but it is **not counted as income**. Total Income, the cash flow chart, and the financial health score only count money that is genuinely new, like salary or a bonus.
 
 ## Creating a goal
 
