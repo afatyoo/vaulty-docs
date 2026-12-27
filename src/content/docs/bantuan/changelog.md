@@ -8,10 +8,11 @@ sidebar:
 ## 28 Desember 2026
 
 **Baru**
-- **Rekening utama.** Pilih rekening yang otomatis terpakai saat mencatat tabungan, lewat tombol **Jadikan utama** di halaman Rekening.
+- **Rekening utama.** Pilih rekening yang otomatis terpakai saat mencatat tabungan dan membayar tagihan, lewat tombol **Jadikan utama** di halaman Rekening.
 
 **Perbaikan**
 - **Penarikan tabungan sekarang masuk ke saldo rekening.** Saat mencatat setoran atau penarikan kamu bisa memilih rekeningnya. Sebelumnya saldo rekening tidak berubah. Untuk catatan lama, klik ikon pensil, pilih rekeningnya, lalu simpan.
+- **Tagihan yang dicentang sekarang mengurangi saldo rekening.** Pilih rekeningnya di **Bayar dari** pada halaman Tagihan. Tagihan yang dicentang sebelum pukul 07.00 WIB juga tidak lagi tercatat di tanggal kemarin.
 - **Saldo lama tidak lagi hilang dari Dashboard** setelah kamu menambah rekening pertama. **Saldo dari semua catatan** tetap tampil di bawah saldo rekening.
 
 ## 22 Desember 2026

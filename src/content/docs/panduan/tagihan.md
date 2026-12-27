@@ -23,6 +23,8 @@ sidebar:
 
 Klik lingkaran di kiri nama tagihan. Tagihan berubah **Sudah Dibayar** (dicoret), dan pembayarannya dicatat sebagai pengeluaran bulan itu. Jumlah yang dibayar harus sama dengan jumlah tagihan. Pembayaran dengan nominal lain ditolak, jadi tagihan tidak bisa ditandai lunas dengan jumlah yang salah.
 
+Kalau kamu punya rekening, pilih yang membayar di **Bayar dari**, di atas daftar tagihan. Saldonya berkurang saat tagihan dicentang dan kembali saat centangnya dibatalkan. Rekening utama terpilih otomatis. Saldo boleh menjadi minus, tandanya ada uang masuk yang belum kamu catat.
+
 ## Membaca ringkasan
 
 Empat kartu di atas menunjukkan **Total Tagihan**, **Sudah Dibayar**, **Belum Dibayar**, dan **Terlambat**. Tagihan yang lewat jatuh tempo tanpa pembayaran diberi label merah **Terlambat**, dan tagihan yang mendekati jatuh tempo muncul di kartu **Tagihan mendatang** di dashboard.

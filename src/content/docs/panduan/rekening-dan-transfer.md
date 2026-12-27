@@ -33,7 +33,7 @@ Rekening yang sudah dipakai tidak bisa dihapus, hanya **diarsipkan**. Mengganti 
 
 ### Rekening utama
 
-Rekening utama terpilih otomatis saat kamu mencatat setoran atau penarikan di menu **Tabungan**. Awalnya rekening uang tunai yang paling atas. Untuk menggantinya, klik **Jadikan utama** di kartu rekening lain. Kartu kredit dan rekening investasi tidak bisa jadi rekening utama.
+Rekening utama terpilih otomatis saat kamu mencatat setoran atau penarikan di menu **Tabungan** dan saat mencentang tagihan. Awalnya rekening uang tunai yang paling atas. Untuk menggantinya, klik **Jadikan utama** di kartu rekening lain. Kartu kredit dan rekening investasi tidak bisa jadi rekening utama.
 
 ![Formulir Tambah rekening](../../../assets/screens/id/accounts-form.webp)
 

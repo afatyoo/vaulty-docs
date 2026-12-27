@@ -23,6 +23,8 @@ sidebar:
 
 Click the circle to the left of the bill name. The bill becomes **Paid** (struck through), and the payment is recorded as an expense for that month. The amount paid must equal the bill amount. A payment with any other amount is rejected, so a bill cannot be marked paid with the wrong amount.
 
+If you have accounts, choose the one that pays in **Pay from**, above the bill list. Its balance goes down when you tick a bill and comes back when you untick it. Your main account is picked automatically. The balance can go below zero, which means some incoming money has not been recorded yet.
+
 ## Reading the summary
 
 The four cards at the top show **Total Bills**, **Paid**, **Unpaid**, and **Overdue**. A bill past its due date without payment gets a red **Overdue** label, and bills nearing their due date show up in the **Upcoming bills** card on the dashboard.

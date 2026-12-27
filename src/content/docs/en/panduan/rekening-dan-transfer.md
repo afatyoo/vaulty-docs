@@ -33,7 +33,7 @@ An account that has been used cannot be deleted, only **archived**. Renaming an 
 
 ### Main account
 
-Your main account is picked automatically when you record a deposit or withdrawal in the **Savings** menu. At first it is the top bank, e-wallet, or cash account. To change it, click **Make main** on another account card. Credit cards and investment accounts cannot be the main account.
+Your main account is picked automatically when you record a deposit or withdrawal in the **Savings** menu and when you tick a bill. At first it is the top bank, e-wallet, or cash account. To change it, click **Make main** on another account card. Credit cards and investment accounts cannot be the main account.
 
 ![Add account form](../../../../assets/screens/en/accounts-form.webp)
 

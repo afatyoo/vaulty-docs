@@ -8,10 +8,11 @@ sidebar:
 ## December 28, 2026
 
 **New**
-- **Main account.** Choose the account used automatically when you record savings, with the **Make main** button on the Accounts page.
+- **Main account.** Choose the account used automatically when you record savings and pay bills, with the **Make main** button on the Accounts page.
 
 **Fixed**
 - **Savings withdrawals now reach your account balance.** When you record a deposit or withdrawal you can choose the account. Before this, the account balance did not change. For older entries, click the pencil icon, choose the account, and save.
+- **Ticking a bill now lowers your account balance.** Choose the account in **Pay from** on the Bills page. Bills ticked in the early morning are also no longer recorded on the previous day.
 - **Your earlier balance no longer disappears from the Dashboard** after you add your first account. **Balance from all records** stays below the account balance.
 
 ## December 22, 2026
