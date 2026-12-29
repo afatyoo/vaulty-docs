@@ -9,15 +9,15 @@ Three pages that help you read your data, not just record it.
 
 ## Spending Insights
 
-![Spending Insights page with the category chart and advanced insights](../../../../assets/screens/en/insights.webp)
+![Spending Insights page with ranked categories and advanced insights](../../../../assets/screens/en/insights.webp)
 
-This page shows your spending per category for the selected month: a pie chart, a ranking of categories, and a few automatic insight sentences. Click a category to see its transactions. Available on every plan.
+This page shows your spending per category for the selected month. It opens with a one sentence summary, such as which category cost the most, followed by the categories ranked from the largest with their share. Click a category to see its transactions. Available on every plan.
 
 ### Advanced insights (Family plan)
 
 At the bottom of the page, the Family plan adds three analyses:
 
-1. **Compared with last month:** a per-category table (this month, last month, the change and its percentage) with a summary such as "your spending is up 40%, mostly in Food".
+1. **Compared with last month:** a list per category (this month, last month, the change and its percentage) with a summary such as "your spending is up 40%, mostly in Food".
 2. **End-of-month projection:** an estimate of total spending by month end based on the pace so far, compared with income, plus a list of budgeted categories projected to go over their limit. The projection only applies to the current month and appears after at least 5 days of data.
 3. **Spending per member:** who recorded how much, useful for families.
 
@@ -29,7 +29,7 @@ Available on the Personal plan and above.
 
 ![Expense heat map page](../../../../assets/screens/en/heatmap.webp)
 
-The heat map shows **the days and times you spend the most**. A darker color means higher spending. It helps you spot habits, such as overspending on weekends.
+The heat map is a one month calendar that shows **which days you spend the most**. A darker color means higher spending, and each date shows its total. Click a date to see its transactions. It helps you spot habits, such as overspending on weekends.
 
 ## Financial Health Score
 
@@ -46,7 +46,7 @@ A score from 0 to 100 built from four components:
 | Spending Stability | 20 | how spending changed from last month |
 | Tracking Consistency | 10 | how regularly you record transactions |
 
-Below the score are **Recommendations** pointing to what to improve first.
+Each component shows its points. Those below the maximum show **What to do** to raise them.
 
 ### How each component is calculated
 
@@ -63,7 +63,7 @@ Below the score are **Recommendations** pointing to what to improve first.
 | 60 to 79 | **Moderate** | Decent, but some indicators can still improve. |
 | 0 to 59 | **Attention required** | Several indicators need attention soon. |
 
-Hover the **exclamation icon** on the status badge (on a phone, tap it). A comment-style bubble appears with what that status means and up to three things to do, taken from your weakest indicators. For example saving up to about 20% of income, cutting spending in categories over budget, setting a budget per category, or recording transactions more regularly.
+The meaning of the status is written right below the score. The suggested steps follow each component, for example saving up to about 20% of income, cutting spending in categories over budget, setting a budget per category, or recording transactions more regularly.
 
 An AI agent connected through MCP can also read this score with the `get_financial_health` tool, using the same formula.
 
@@ -71,7 +71,7 @@ An AI agent connected through MCP can also read this score with the `get_financi
 
 ![Insights for you card](../../../../assets/screens/en/insights-smart.webp)
 
-Besides the Insights page, Vaulty checks your own data and tells you what deserves attention. The **Insights for you** card on the Dashboard shows up to 3, and new insights also arrive as notifications. Click **X** to dismiss one; it does not come back that month. **Check again** recalculates right now, and Vaulty also checks every 6 hours.
+Besides the Insights page, Vaulty checks your own data and tells you what deserves attention. The **Insights for you** card on the Dashboard shows up to 3, click **See all** for the rest. New insights also arrive as notifications. Click **X** to dismiss one; it does not come back that month. **Check again** recalculates right now, and Vaulty also checks every 6 hours.
 
 What it checks:
 

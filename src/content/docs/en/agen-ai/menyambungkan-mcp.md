@@ -52,7 +52,7 @@ Ask your agent, for example:
 
 - "What is my total spending this month, and which category is the largest?"
 - "Which budgets have I gone over?"
-- "Record a coffee expense of Rp 25,000 in the Food category."
+- "Record a coffee expense of Rp 25,000 in the Food category, from the Mandiri account with QRIS."
 - "What is my financial health score this month, and what should I improve?"
 - "Which bills are still unpaid this month? Mark the electricity bill as paid."
 - "How far along is my vacation goal, and how much should I deposit each month?"
@@ -66,6 +66,8 @@ Requests that record or change data need a token with write access. The agent wi
 - **Deleting** always needs explicit confirmation (`confirm: true`), and the data goes to the trash for 30 days. Restoring is done from the Trash menu in the app.
 - All amounts use your organization's **recording currency**, not always rupiah.
 - At most **60 requests per minute** per token and **10 active tokens** per organization.
+- A token is revoked automatically when its creator changes their password, gets a new role, or is removed, or when ownership moves. Create a new token afterwards.
+- An agent sees what the token's creator sees. Accounts limited for that person are hidden from the agent too.
 - Every call is checked again: the token is not revoked or expired, its creator is still a member of the organization, and the plan still includes MCP.
 - Everything recorded through MCP is written to the activity log with the token name.
 - Downgrading to Free closes MCP access. Tokens are not deleted and work again when you upgrade.

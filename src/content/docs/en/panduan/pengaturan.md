@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-Open **Settings** from the gear icon on the left or the account menu. Each section below is a row you can expand, click its title to open it.
+Open **Settings** from the gear icon on the left or the account menu. Use the **section menu** to jump to the setting you need: **Security**, **Display**, **Device and notifications**, and **Data and access**.
 
-![Settings page](../../../../assets/screens/en/settings.webp)
+![Settings page with the section menu](../../../../assets/screens/en/settings.webp)
 
 ## Change password
 
-Enter your current password, then the new one twice (at least 12 characters with an uppercase letter, a lowercase letter, and a number). Other devices are signed out automatically, this device stays signed in.
+Enter your current password, then the new one twice (at least 12 characters with an uppercase letter, a lowercase letter, and a number). Other devices are signed out automatically, this device stays signed in. AI agent tokens you created are revoked too, so create a new one afterwards.
 
 **Accounts created with Google** have no password. Click **Confirm with Google**, pick the same Google account, then create your first password. The confirmation is valid for 5 minutes and also covers passkeys and two-step verification.
 
@@ -29,7 +29,7 @@ The list of devices currently signed in. Click the sign-out icon next to a devic
 
 ## Install as an app
 
-The **Install app** card helps you add Vaulty to your phone's home screen or your computer. On iPhone, follow the manual instructions shown.
+The **Add to home screen** section helps you add Vaulty to your phone's home screen or your computer. On iPhone, follow the manual instructions shown.
 
 ## AI agent access (MCP)
 
@@ -41,11 +41,19 @@ Create a token to connect an AI assistant. The full guide is in [Connecting an A
 
 ![Email notifications section in Settings](../../../../assets/screens/en/settings-notifications.webp)
 
-Set a destination address, then turn on **Send email** for bill due dates, budgets nearly used up, and debt installments (how many days ahead and the budget threshold can be set here too).
+Enter the destination address, then turn on **Send email** for bill due dates, budgets nearly used up, and debt installments (how many days ahead and the budget threshold can be set here too).
 
 Turn on **Email on every transaction** to get an email each time you record an income or expense. Off by default. Fill in **Minimum amount** if you only want to hear about transactions above a certain amount, leave it empty for every amount.
 
-The **Send Test Email** button confirms your SMTP setup works, and **Check Now** refreshes the list of alerts already sent.
+### Using an address other than your account email
+
+If the destination differs from your account email, the owner of that address has to agree first. Vaulty sends a confirmation link there, and notifications start only after the link is opened. The link is valid for **3 days**. Until it is confirmed there is a note under the email field with a **Send the link again** button (up to 5 times a day).
+
+A different address you saved earlier also needs to be confirmed once. Your own verified account email does not.
+
+One person receives at most **50 notification emails per day**. Notifications inside the app still all appear.
+
+The **Send Test Email** button sends one test email to that address, and **Check Now** refreshes the list of alerts already sent.
 
 ## Language, appearance, and currency
 
@@ -74,7 +82,7 @@ Under **Devices and sessions** there is a **Login history** for the last 90 days
 
 ![Add to home screen section with the device notification switch](../../../../assets/screens/en/settings-device.webp)
 
-On the **Install app** card there is a **Notifications on this device** switch. When on, the same notifications as the bell in the app (bills due, budgets running out, insights, goals) also appear on your device even when Vaulty is closed. They only contain a short title and message. The switch is per device. On iPhone and iPad, add Vaulty to your Home Screen first, then open it from that icon. If the switch cannot be turned on, push notifications are not enabled on the server yet or notification permission was denied on your device.
+In the **Add to home screen** section there is a **Notifications on this device** switch. When on, the same notifications as the bell in the app (bills due, budgets running out, insights, goals) also appear on your device even when Vaulty is closed. They only contain a short title and message. The switch is per device. On iPhone and iPad, add Vaulty to your Home Screen first, then open it from that icon. If the switch cannot be turned on, push notifications are not enabled on the server yet or notification permission was denied on your device.
 
 ## Summary email (Personal and above)
 

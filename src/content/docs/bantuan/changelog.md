@@ -5,6 +5,40 @@ sidebar:
   order: 4
 ---
 
+## 29 Desember 2026
+
+**Baru**
+- **Tampilan baru di semua halaman.** Tiap halaman punya susunan yang sesuai isinya. Rekening tampil sebagai kartu dengan rincian di sampingnya, pengeluaran disusun per hari, tagihan menurut jatuh tempo, dan anggaran seperti amplop dengan sisa uang sebagai angka utama.
+- **Rekening dan metode terpisah.** Pilih rekening yang saldonya bergerak dan cara bayarnya masing-masing, misalnya Mandiri dengan QRIS. Catatan lama tetap terhitung seperti sebelumnya.
+- **Formulir lengkap dari Dashboard.** Tombol **Catat baru** membuka formulir yang sama dengan halaman Pemasukan dan Pengeluaran, termasuk rekening, metode, tag, dan struk.
+- **Pratinjau laporan.** Halaman Laporan menampilkan bentuk laporannya sebelum diunduh. PDF dan Excel sekarang memuat rekening dan metode.
+- **Tur produk diperbarui** mengikuti tampilan baru, dan sekarang mencakup Rekening, Tag, dan Dokumen.
+
+**Keamanan**
+- **Alamat email notifikasi perlu dikonfirmasi** kalau berbeda dari email akunmu. Alamat berbeda yang sudah tersimpan berhenti menerima notifikasi sampai tautannya dibuka. Kirim tautannya dari Pengaturan, bagian **Notifikasi Email**.
+- **Rekening yang dibatasi tertutup di semua tempat.** Tabungan, target, aturan otomatis, backup, notifikasi, dan agen AI ikut menyembunyikannya. Catatan yang terhubung ke rekening itu hanya bisa diubah pemilik dan admin.
+- **Token agen AI dicabut otomatis** saat password diganti, peran diubah, anggota dikeluarkan, atau kepemilikan berpindah.
+- **Admin Vaulty tidak bisa lagi mengganti password atau mematikan verifikasi dua langkah pelanggan.** Admin hanya bisa mengirim tautan pemulihan ke email pemilik akun.
+- **Data keuangan dibersihkan dari browser** saat keluar atau berganti akun.
+
+**Batas baru**
+- Struk: 2.000 berkas atau 500 MB per organisasi.
+- Unduhan ZIP: paling besar 1 GB, satu unduhan pada satu waktu.
+- Email notifikasi: 50 per hari untuk tiap orang.
+
+**Perbaikan**
+- Insight di halaman Target sekarang mengikuti bahasa aplikasi. Sebelumnya selalu berbahasa Indonesia.
+
+## 28 Desember 2026
+
+**Baru**
+- **Rekening utama.** Pilih rekening yang otomatis terpakai saat mencatat tabungan dan membayar tagihan, lewat tombol **Jadikan utama** di halaman Rekening.
+
+**Perbaikan**
+- **Penarikan tabungan sekarang masuk ke saldo rekening.** Saat mencatat setoran atau penarikan kamu bisa memilih rekeningnya. Sebelumnya saldo rekening tidak berubah. Untuk catatan lama, klik ikon pensil, pilih rekeningnya, lalu simpan.
+- **Tagihan yang dicentang sekarang mengurangi saldo rekening.** Pilih rekeningnya di **Bayar dari** pada halaman Tagihan. Tagihan yang dicentang sebelum pukul 07.00 WIB juga tidak lagi tercatat di tanggal kemarin.
+- **Saldo lama tidak lagi hilang dari Dashboard** setelah kamu menambah rekening pertama. **Saldo dari semua catatan** tetap tampil di bawah saldo rekening.
+
 ## 22 Desember 2026
 
 **Baru**

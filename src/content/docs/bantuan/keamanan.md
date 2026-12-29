@@ -13,9 +13,13 @@ sidebar:
 - **Verifikasi dua langkah (TOTP)** dengan kode pemulihan, untuk paket Personal ke atas. Rahasia TOTP disimpan terenkripsi. Setiap kode TOTP hanya bisa dipakai sekali, dan satu tantangan login hanya bisa diselesaikan sekali.
 - **Data antar organisasi terpisah.** Setiap permintaan ke server diperiksa terhadap organisasi aktifmu. Tidak ada cara melihat data organisasi lain.
 - **Peran per anggota.** Pemilik, admin, member, dan viewer punya izin berbeda, dan izinnya diperiksa di server, bukan hanya disembunyikan di tampilan.
-- **Tautan sekali pakai dan berbatas waktu:** verifikasi email 24 jam, reset password 1 jam, undangan anggota 7 hari.
+- **Rekening yang dibatasi tetap tertutup.** Aturan siapa yang boleh melihat diperiksa di semua jalur: halaman, ekspor, notifikasi, dan agen AI.
+- **Tautan berbatas waktu:** verifikasi email 24 jam, reset password 1 jam, konfirmasi alamat notifikasi 3 hari, undangan anggota 7 hari.
+- **Email notifikasi hanya ke alamat yang setuju.** Alamat selain email akunmu harus mengonfirmasi dulu.
+- **Admin Vaulty tidak bisa mengganti passwordmu atau mematikan verifikasi dua langkahmu.** Admin hanya bisa mengirim tautan pemulihan ke emailmu, dan kamu sendiri yang menyelesaikannya.
+- **Data dibersihkan dari browser** saat kamu keluar atau berganti akun, supaya tidak terlihat oleh orang berikutnya di perangkat yang sama.
 - **Pembayaran lewat Midtrans.** Data kartu diproses Midtrans dan tidak pernah disimpan Vaulty.
-- **Token agen AI (MCP)** disimpan hanya dalam bentuk hash, terikat satu organisasi, bisa dibatasi baca saja, dan bisa dicabut kapan saja. Semua token agen milikmu otomatis dicabut saat password direset lewat tautan reset.
+- **Token agen AI (MCP)** disimpan hanya dalam bentuk hash, terikat satu organisasi, bisa dibatasi baca saja, dan bisa dicabut kapan saja. Semua token agen milikmu otomatis dicabut saat password diganti atau direset, saat peranmu diubah, dan saat kamu dikeluarkan dari organisasi.
 - **Catatan aktivitas.** Perubahan data tercatat (siapa, apa, kapan), termasuk yang dilakukan lewat MCP.
 - **Kotak sampah.** Data yang dihapus bisa dipulihkan.
 

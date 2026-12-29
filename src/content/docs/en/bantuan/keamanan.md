@@ -13,9 +13,13 @@ sidebar:
 - **Two-step verification (TOTP)** with recovery codes, on the Personal plan and above. The TOTP secret is stored encrypted. Each TOTP code works only once, and a sign-in challenge can only be completed once.
 - **Organizations are separated.** Every request to the server is checked against your active organization. There is no way to see another organization's data.
 - **Per-member roles.** Owner, admin, member, and viewer have different permissions, and they are enforced on the server, not just hidden in the interface.
-- **Single-use, time-limited links:** email verification 24 hours, password reset 1 hour, member invitations 7 days.
+- **Limited accounts stay closed.** The rule on who can see them is checked everywhere: pages, exports, notifications, and AI agents.
+- **Time limited links:** email verification 24 hours, password reset 1 hour, notification address confirmation 3 days, member invitations 7 days.
+- **Notification emails only go to addresses that agreed.** Any address other than your account email has to confirm first.
+- **Vaulty admins cannot change your password or turn off your two-step verification.** They can only send a recovery link to your email, and you complete it yourself.
+- **Your data is cleared from the browser** when you sign out or switch accounts, so the next person on the same device does not see it.
 - **Payments through Midtrans.** Card data is processed by Midtrans and never stored by Vaulty.
-- **AI agent (MCP) tokens** are stored only as a hash, tied to one organization, can be limited to read only, and can be revoked at any time. All of your agent tokens are revoked automatically when you reset your password through the reset link.
+- **AI agent (MCP) tokens** are stored only as a hash, tied to one organization, can be limited to read only, and can be revoked at any time. All of your agent tokens are revoked automatically when you change or reset your password, when your role changes, and when you are removed from the organization.
 - **Activity log.** Changes are recorded (who, what, when), including those made through MCP.
 - **Trash.** Deleted data can be restored.
 

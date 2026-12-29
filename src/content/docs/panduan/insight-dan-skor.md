@@ -9,15 +9,15 @@ Tiga halaman yang membantu membaca datamu, bukan sekadar mencatatnya.
 
 ## Kemana Uang Saya (Insight)
 
-![Halaman Kemana Uang Saya dengan grafik kategori dan insight lanjutan](../../../assets/screens/id/insights.webp)
+![Halaman Kemana Uang Saya dengan peringkat kategori dan insight lanjutan](../../../assets/screens/id/insights.webp)
 
-Halaman ini menunjukkan pengeluaranmu per kategori untuk bulan yang dipilih: grafik lingkaran, peringkat kategori, dan beberapa kalimat insight otomatis. Klik sebuah kategori untuk melihat transaksinya. Tersedia di semua paket.
+Halaman ini menunjukkan pengeluaranmu per kategori untuk bulan yang dipilih. Paling atas ada satu kalimat ringkasan, misalnya kategori mana yang paling banyak menghabiskan uang, lalu peringkat kategori dari yang terbesar beserta porsinya. Klik sebuah kategori untuk melihat transaksinya. Tersedia di semua paket.
 
 ### Insight lanjutan (paket Family)
 
 Di bagian bawah halaman, paket Family mendapat tiga analisis tambahan:
 
-1. **Dibanding bulan lalu:** tabel per kategori (bulan ini, bulan lalu, selisih dan persentasenya) dengan ringkasan seperti "pengeluaranmu naik 40%, terutama di Makanan".
+1. **Dibanding bulan lalu:** daftar per kategori (bulan ini, bulan lalu, selisih dan persentasenya) dengan ringkasan seperti "pengeluaranmu naik 40%, terutama di Makanan".
 2. **Proyeksi akhir bulan:** perkiraan total pengeluaran sampai akhir bulan berdasarkan laju sejauh ini, dibandingkan dengan pemasukan, dan daftar kategori beranggaran yang diproyeksi melebihi batasnya. Proyeksi hanya untuk bulan berjalan dan baru muncul setelah ada data minimal 5 hari.
 3. **Pengeluaran per anggota:** siapa mencatat berapa, berguna untuk keluarga.
 
@@ -29,7 +29,7 @@ Tersedia di paket Personal ke atas.
 
 ![Halaman peta panas pengeluaran](../../../assets/screens/id/heatmap.webp)
 
-Peta panas menunjukkan **hari dan waktu pengeluaranmu paling banyak**. Warna lebih pekat berarti pengeluaran lebih besar. Berguna untuk menemukan kebiasaan, misalnya belanja berlebihan di akhir pekan.
+Peta panas adalah kalender satu bulan yang menunjukkan **hari mana pengeluaranmu paling banyak**. Warna lebih pekat berarti pengeluaran lebih besar, dan totalnya tertulis di tiap tanggal. Klik sebuah tanggal untuk melihat transaksinya. Berguna untuk menemukan kebiasaan, misalnya belanja berlebihan di akhir pekan.
 
 ## Skor kesehatan keuangan
 
@@ -46,7 +46,7 @@ Skor 0 sampai 100 dari empat komponen:
 | Stabilitas Pengeluaran | 20 | perubahan pengeluaran dibanding bulan lalu |
 | Konsistensi Pencatatan | 10 | seberapa rutin kamu mencatat |
 
-Di bawah skor ada **Rekomendasi** yang menunjukkan hal paling berpengaruh untuk diperbaiki.
+Tiap komponen tampil dengan nilainya. Yang belum penuh menunjukkan **Yang perlu dilakukan** untuk menaikkannya.
 
 ### Cara tiap komponen dihitung
 
@@ -63,7 +63,7 @@ Di bawah skor ada **Rekomendasi** yang menunjukkan hal paling berpengaruh untuk 
 | 60 sampai 79 | **Cukup** | Lumayan, tapi masih ada indikator yang bisa diperbaiki. |
 | 0 sampai 59 | **Perlu Perhatian** | Beberapa indikator perlu segera dibenahi. |
 
-Arahkan kursor ke **ikon tanda seru** di badge status (di HP, ketuk ikonnya). Muncul balon komentar berisi arti status itu dan sampai tiga langkah yang perlu dilakukan, diambil dari indikator yang paling lemah. Misalnya menabung sampai sekitar 20% dari pemasukan, mengurangi pengeluaran di kategori yang melebihi anggaran, membuat anggaran per kategori, atau mencatat transaksi lebih rutin.
+Arti statusnya tertulis tepat di bawah skor. Langkah yang disarankan mengikuti komponennya, misalnya menabung sampai sekitar 20% dari pemasukan, mengurangi pengeluaran di kategori yang melebihi anggaran, membuat anggaran per kategori, atau mencatat transaksi lebih rutin.
 
 Agen AI yang tersambung lewat MCP juga bisa membaca skor ini dengan alat `get_financial_health`, dengan rumus yang sama.
 
@@ -71,7 +71,7 @@ Agen AI yang tersambung lewat MCP juga bisa membaca skor ini dengan alat `get_fi
 
 ![Kartu Insight untuk kamu](../../../assets/screens/id/insights-smart.webp)
 
-Selain halaman Insight, Vaulty memeriksa datamu sendiri dan memberi tahu hal yang perlu diperhatikan. Kartu **Insight untuk kamu** di Dashboard menampilkan paling banyak 3, dan insight baru juga masuk ke notifikasi. Klik **X** untuk mengabaikan satu insight; insight itu tidak muncul lagi bulan itu. **Periksa ulang** menghitung ulang sekarang, dan Vaulty juga memeriksa tiap 6 jam.
+Selain halaman Insight, Vaulty memeriksa datamu sendiri dan memberi tahu hal yang perlu diperhatikan. Kartu **Insight untuk kamu** di Dashboard menampilkan paling banyak 3, klik **Lihat semua** untuk sisanya. Insight baru juga masuk ke notifikasi. Klik **X** untuk mengabaikan satu insight; insight itu tidak muncul lagi bulan itu. **Periksa ulang** menghitung ulang sekarang, dan Vaulty juga memeriksa tiap 6 jam.
 
 Yang diperiksa:
 

@@ -11,7 +11,7 @@ The **Crypto** menu (**Personal** plan and above) shows market prices, charts, a
 
 ## Market and charts
 
-- The **market list** on the right has 20 coins: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, and ATOM. Use the search box to filter, then click a coin to see its chart.
+- The **market list** on the left (below the chart on a phone) has 20 coins: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, and ATOM. Use the search box to filter, then click a coin to see its chart.
 - The **chart** can be a **Line** or **Candles** (candlesticks with volume). Choose **1D, 1W, 1M, 3M, 1Y**, or **All**.
 - Drag the chart to the left to see older data. The mouse wheel still scrolls the page.
 - Below the chart you see the 24 hour high and low, volume, and the 7 day change.

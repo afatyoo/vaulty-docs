@@ -7,7 +7,7 @@ sidebar:
 
 **Anggaran** membantu menahan pengeluaran per kategori setiap bulan.
 
-![Halaman Anggaran dengan kartu per kategori: terpakai, batas, dan sisa](../../../assets/screens/id/budget.webp)
+![Halaman Anggaran dengan sisa uang tiap kategori](../../../assets/screens/id/budget.webp)
 
 ## Membuat anggaran
 
@@ -19,9 +19,11 @@ sidebar:
 
 ![Formulir Tambah Anggaran](../../../assets/screens/id/budget-form.webp)
 
-## Membaca kartunya
+## Membaca amplopnya
 
-Tiap kartu menampilkan **Terpakai**, **Batas**, dan **Sisa**. Bilah progres berubah **merah** dan sisanya menjadi negatif saat pengeluaran melewati batas. Di atas kartu ada total batas, total terpakai, dan total sisa untuk bulan itu.
+Tiap kategori tampil seperti amplop. Angka besarnya adalah **sisa** uang yang masih boleh dipakai, dan cincin di sampingnya menunjukkan berapa persen yang sudah **terpakai**. Kalau pengeluaran melewati batas, tulisannya berganti dari **Sisa** menjadi **Lewat** dan angkanya menunjukkan kelebihannya.
+
+Amplop yang **hampir habis** atau **melebihi anggaran** tampil paling depan. **Sisa semua anggaran** di bagian atas menjumlahkan semua kategori bulan itu.
 
 ## Catatan
 

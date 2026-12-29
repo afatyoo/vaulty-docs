@@ -5,6 +5,40 @@ sidebar:
   order: 4
 ---
 
+## December 29, 2026
+
+**New**
+- **A new look on every page.** Each page has a layout that fits its content. Accounts are cards with the details next to them, expenses are arranged by day, bills by due date, and budgets look like envelopes with the money left as the main number.
+- **Account and method are separate.** Choose the account whose balance moves and how you paid, for example Mandiri with QRIS. Older entries still count as before.
+- **The full form from the Dashboard.** **New entry** opens the same form as the Income and Expenses pages, including account, method, tags, and receipt.
+- **Report preview.** The Reports page shows what the report looks like before you download it. PDF and Excel now include the account and method.
+- **Updated product tour** that matches the new look, and now covers Accounts, Tags, and Documents.
+
+**Security**
+- **Notification email addresses need confirmation** when they differ from your account email. A different address you saved earlier stops receiving notifications until its link is opened. Send the link from Settings, under **Email Notifications**.
+- **Limited accounts are closed everywhere.** Savings, goals, automatic rules, backups, notifications, and AI agents hide them too. Records linked to such an account can only be changed by owners and admins.
+- **AI agent tokens are revoked automatically** when a password changes, a role changes, a member is removed, or ownership moves.
+- **Vaulty admins can no longer change a customer's password or turn off their two-step verification.** They can only send a recovery link to the account owner's email.
+- **Finance data is cleared from the browser** when you sign out or switch accounts.
+
+**New limits**
+- Receipts: 2,000 files or 500 MB per organization.
+- ZIP download: up to 1 GB, one download at a time.
+- Notification emails: 50 per day for each person.
+
+**Fixed**
+- Tips on the Goals page now follow the app language. They were always in Indonesian before.
+
+## December 28, 2026
+
+**New**
+- **Main account.** Choose the account used automatically when you record savings and pay bills, with the **Make main** button on the Accounts page.
+
+**Fixed**
+- **Savings withdrawals now reach your account balance.** When you record a deposit or withdrawal you can choose the account. Before this, the account balance did not change. For older entries, click the pencil icon, choose the account, and save.
+- **Ticking a bill now lowers your account balance.** Choose the account in **Pay from** on the Bills page. Bills ticked in the early morning are also no longer recorded on the previous day.
+- **Your earlier balance no longer disappears from the Dashboard** after you add your first account. **Balance from all records** stays below the account balance.
+
 ## December 22, 2026
 
 **New**

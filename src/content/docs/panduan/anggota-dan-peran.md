@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-Paket **Family** memungkinkan sampai **5 pengguna** berbagi satu organisasi. Semua anggota melihat data yang sama. Buka dari menu akun, pilih **Anggota**.
+Paket **Family** memungkinkan sampai **5 pengguna** berbagi satu organisasi. Semua anggota melihat data yang sama, kecuali rekening atau anggaran yang kamu [batasi](#berbagi-per-rekening-dan-anggaran-family). Buka dari menu akun, pilih **Anggota**.
 
 ![Halaman Anggota dan Undangan](../../../assets/screens/id/members.webp)
 
@@ -30,9 +30,9 @@ Undangan hanya bisa diterima oleh pemilik email yang diundang. Penerima harus ma
 
 ## Mengubah atau mengeluarkan anggota
 
-Di tabel **Anggota Organisasi**, ubah peran lewat kotak pilihan, atau klik **Hapus** untuk mengeluarkan anggota. **Jadikan Pemilik** memindahkan kepemilikan organisasi ke anggota tersebut.
+Di daftar **Anggota Organisasi**, ubah peran lewat kotak pilihan, atau klik **Keluarkan** untuk mengeluarkan anggota. **Jadikan Pemilik** memindahkan kepemilikan organisasi ke anggota tersebut.
 
-Anggota yang dikeluarkan langsung kehilangan akses, termasuk token agen AI yang dia buat.
+Anggota yang dikeluarkan langsung kehilangan akses, termasuk token agen AI yang dia buat. Tokennya juga dicabut saat perannya diubah atau kepemilikan berpindah.
 
 ## Kode undangan dan undang banyak orang (Family)
 
@@ -40,4 +40,8 @@ Di halaman **Anggota** kamu bisa mengundang sampai **20 email sekaligus**. Atau 
 
 ## Berbagi per rekening dan anggaran (Family)
 
-Pemilik dan admin bisa membatasi sebuah rekening atau anggaran hanya untuk anggota tertentu, lewat tombol berbagi di kartunya. Anggota yang tidak dipilih tidak melihat rekening itu, saldonya, transfernya, transaksinya, dan juga tidak melihatnya di prakiraan, deteksi transaksi ganda, ekspor backup, dan agen AI. Pemilik dan admin selalu melihat semuanya.
+Pemilik dan admin bisa membatasi sebuah rekening atau anggaran hanya untuk anggota tertentu, lewat tombol **Siapa yang bisa melihat**. Untuk rekening, tombolnya ada di rincian rekening. Untuk anggaran, ada di amplopnya.
+
+Anggota yang tidak dipilih tidak melihat rekening itu, saldonya, transfernya, dan transaksinya. Tabungan, target, dan aturan otomatis yang memakai rekening itu juga disembunyikan, begitu pula di prakiraan, deteksi transaksi ganda, ekspor backup, notifikasi, dan agen AI.
+
+Catatan yang terhubung ke rekening yang dibatasi hanya bisa diubah atau dihapus oleh pemilik dan admin. Pemilik dan admin selalu melihat semuanya.

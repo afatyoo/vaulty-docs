@@ -92,7 +92,7 @@ async function newPage(browser, lang) {
   const page = await context.newPage();
   await page.setViewport({ width: 1440, height: 900 });
   await page.evaluateOnNewDocument((lang) => {
-    try { localStorage.setItem('finance-language', JSON.stringify({ state: { language: lang }, version: 0 })); } catch { /* abaikan */ }
+    try { localStorage.setItem('finance-language', JSON.stringify({ state: { language: lang }, version: 0 })); localStorage.setItem('vaulty.whatsNewSeen', 'page-layouts'); } catch { /* abaikan */ }
   }, lang);
   return page;
 }
@@ -230,7 +230,6 @@ async function capture(browser, lang, acct) {
   await visit(page, '/planning'); await shot(page, lang, 'planning-worth');
   let tabs = await page.$$('[role=tab]'); await tabs[1].click(); await sleep(1200); await shot(page, lang, 'planning-debts');
   tabs = await page.$$('[role=tab]'); await tabs[2].click(); await sleep(900); await shot(page, lang, 'planning-rules');
-  tabs = await page.$$('[role=tab]'); await tabs[3].click(); await sleep(900); await shot(page, lang, 'planning-notifications');
   await go('/master-data', 'master-data');
   await go('/members', 'members');
   await visit(page, '/subscription');
@@ -273,7 +272,7 @@ async function captureForms(browser, lang, acct) {
     await page.keyboard.press('Escape'); await sleep(300);
   }
   await visit(page, '/expense');
-  const clip = await page.$('table tbody tr td:last-child button'); if (clip) { await clip.click(); await sleep(900); }
+  const clip = await page.$('main button[aria-label^="Upload Bukti"], main button[aria-label^="Upload Receipt"]'); if (clip) { await clip.click(); await sleep(900); } else console.log('  ! expense-receipt: tombol klip tidak ada');
   await shot(page, lang, 'expense-receipt');
   await page.close();
 }
@@ -305,6 +304,8 @@ try {
       console.log(`== ${lang}: memotret`);
       await capture(browser, lang, saved[lang]);
     }
+    // recapture: hanya layar yang memakai akun demo, tanpa akun onboarding baru.
+    if (process.argv[3] === 'recapture') { await captureForms(browser, lang, saved[lang]); await captureTour(browser, lang, saved[lang]); continue; }
     if (process.argv[3] === 'forms') { await captureForms(browser, lang, saved[lang]); continue; }
     await captureForms(browser, lang, saved[lang]);
     await captureTour(browser, lang, saved[lang]);

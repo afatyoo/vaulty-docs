@@ -7,7 +7,7 @@ sidebar:
 
 The **Documents** menu (**Personal** plan and above) keeps your family's important files in one place: insurance policies, vehicle papers, certificates, warranty cards, and the like.
 
-![Family documents page with a notice for a document about to expire](../../../../assets/screens/en/documents.webp)
+![Family documents page grouped by expiry date](../../../../assets/screens/en/documents.webp)
 
 ## Upload a document
 
@@ -22,11 +22,11 @@ An organization can keep up to **200 documents**.
 
 ## Reminders
 
-A document with an expiry date is reminded **30 days** and **7 days** before it expires, through in-app notifications. A notice at the top of the page counts documents that expire within 30 days or already have.
+A document with an expiry date is reminded **30 days** and **7 days** before it expires, through in-app notifications. Documents are grouped by expiry, with expired ones and those **Expiring soon** at the top. Documents with **No expiry date** get no reminder.
 
 ## Download all files
 
-**Owners** and **admins** see a **Download all files (ZIP)** button. The ZIP holds the family documents, account statements, and receipt photos under readable names. Files are not part of the JSON backup so that the backup stays small, so this ZIP is its companion.
+**Owners** and **admins** see a **Download all files (ZIP)** button. The ZIP holds the family documents, account statements, and receipt photos under readable names. Files are not part of the JSON backup so that the backup stays small, so this ZIP is its companion. It can hold up to **1 GB**, and an organization can run one ZIP download at a time.
 
 ## Careful with identity documents
 

@@ -7,12 +7,12 @@ sidebar:
 
 **Master data** adalah daftar pilihan yang muncul di formulir: kategori pemasukan, kategori pengeluaran, dan metode pembayaran. Buka dari menu akun (avatar di kanan atas).
 
-![Halaman Master Data dengan tab kategori dan metode pembayaran](../../../assets/screens/id/master-data.webp)
+![Halaman Master Data dengan tiga daftar: kategori pemasukan, kategori pengeluaran, dan metode pembayaran](../../../assets/screens/id/master-data.webp)
 
 ## Menambah pilihan
 
-1. Pilih tab: **Kategori Pemasukan**, **Kategori Pengeluaran**, atau **Metode Pembayaran**.
-2. Klik **Tambah Data**.
+1. Cari daftarnya: **Kategori Pemasukan**, **Kategori Pengeluaran**, atau **Metode Pembayaran**. Di layar lebar ketiganya berjajar, di ponsel pilih lewat tab.
+2. Klik tombol tambah di daftar itu.
 3. Ketik nama baru lalu simpan.
 
 ![Formulir Tambah Data pada Master Data](../../../assets/screens/id/master-data-form.webp)
@@ -23,5 +23,6 @@ Klik ikon tempat sampah di samping nama. Transaksi lama yang sudah memakai nama 
 
 ## Catatan
 
+- **Metode pembayaran** adalah cara membayar, misalnya QRIS, transfer, atau debit. Bank dan e-wallet dicatat sebagai [rekening](/panduan/rekening-dan-transfer/#rekening-dan-metode), bukan di sini. Kalau QRIS belum ada di daftarmu, tambahkan sendiri.
 - Daftar awal dibuat saat kamu mendaftar, dalam bahasa yang kamu pilih. Daftar ini milikmu dan tidak berganti kalau kamu mengubah bahasa aplikasi.
 - Gunakan nama singkat dan konsisten supaya insight dan laporan rapi.

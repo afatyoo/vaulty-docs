@@ -5,7 +5,7 @@ sidebar:
   order: 9.7
 ---
 
-**Personal** plan and above. The rules live in **Planning**, on the **Category Rules** tab, under **Advanced rules**.
+**Personal** plan and above. The rules live in **Planning**, **Category Rules**, under **Advanced rules**.
 
 ## Advanced rules
 
@@ -56,4 +56,4 @@ When you type a transaction name and the category is still empty, Vaulty can gue
 - Category rules you create **always win** over the guess.
 - The guess only appears once you have at least **30 categorized transactions**, and only when it is confident enough.
 - It is calculated on Vaulty's server from your own data and is not sent to an outside service.
-- It can be turned off with the switch on the **Category Rules** tab.
+- It can be turned off with the switch in **Category Rules**.

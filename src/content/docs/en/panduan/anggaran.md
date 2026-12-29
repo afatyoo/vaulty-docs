@@ -7,7 +7,7 @@ sidebar:
 
 **Budget** helps you hold back spending per category each month.
 
-![Budget page with a card per category: spent, limit, and remaining](../../../../assets/screens/en/budget.webp)
+![Budget page with the money left in each category](../../../../assets/screens/en/budget.webp)
 
 ## Creating a budget
 
@@ -19,9 +19,11 @@ sidebar:
 
 ![Add Budget form](../../../../assets/screens/en/budget-form.webp)
 
-## Reading the cards
+## Reading the envelopes
 
-Each card shows **Spent**, **Limit**, and **Remaining**. The progress bar turns **red** and the remainder goes negative when spending passes the limit. Above the cards are the total limit, total spent, and total remaining for that month.
+Each category looks like an envelope. The big number is what is **left** to spend, and the ring next to it shows the percentage already **used**. When spending passes the limit, the label changes from **Left** to **Over by** and the number shows by how much.
+
+Envelopes that are **almost used up** or **over budget** come first. **Left across all budgets** at the top adds up every category for that month.
 
 ## Notes
 

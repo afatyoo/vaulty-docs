@@ -21,7 +21,7 @@ Semua langkah bisa dilewati lewat tombol di pojok kanan atas.
 
 Pertama kali kamu membuka dashboard, Vaulty bertanya **"Mau lihat fitur-fitur Vaulty?"**.
 
-- **Ya, tunjukkan:** tur berjalan dari dashboard lalu ke tiap menu, dengan penjelasan fungsi menu, tombol tambah, dan cara membaca daftarnya.
+- **Ya, tunjukkan:** tur berjalan dari dashboard lalu ke tiap menu, dengan penjelasan fungsi menu, tombol tambah, dan cara membaca halamannya. Di Rekening kamu ditunjukkan rincian satu rekening, dan di Tagihan cara memilih rekening yang membayar.
 - **Nanti saja:** kamu diberi tahu bahwa tur bisa dimulai lagi kapan saja.
 
 Tur **menyesuaikan paketmu**: halaman yang tidak termasuk paketmu dilewati, dan di akhir ada ringkasan fitur di paket yang lebih tinggi. Tombol **Lewati tur** tersedia di setiap langkah.
