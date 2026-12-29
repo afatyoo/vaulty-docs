@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-The **Family** plan lets up to **5 users** share one organization. Everyone sees the same data. Open it from the account menu and choose **Members**.
+The **Family** plan lets up to **5 users** share one organization. Everyone sees the same data, except accounts or budgets you [limit](#sharing-per-account-and-budget-family). Open it from the account menu and choose **Members**.
 
 ![Members and Invitations page](../../../../assets/screens/en/members.webp)
 
@@ -30,14 +30,18 @@ An invitation can only be accepted by the owner of the invited email. The recipi
 
 ## Changing or removing a member
 
-In the **Organization Members** table, change a role with the dropdown, or click **Remove** to take someone out. **Make Owner** transfers ownership of the organization to that member.
+In the **Organization Members** list, change a role with the dropdown, or click **Remove** to take someone out. **Make Owner** transfers ownership of the organization to that member.
 
-A removed member loses access right away, including any AI agent tokens they created.
+A removed member loses access right away, including any AI agent tokens they created. Those tokens are also revoked when their role changes or ownership moves.
 
 ## Invite codes and inviting many people (Family)
 
-On the **Members** page you can invite up to **20 emails at once**. Or click **Create code** to make an **invite code**: pick the role, how many times it can be used (1 to 20), and how long it lasts (1 to 30 days). At most 10 codes can be active, and each can be revoked at any time. The person who receives a code enters it on the Members page. Attempts to enter a code are limited to 10 per 15 minutes.
+On the **Members** page you can invite up to **20 emails at once**. Or click **Make code** to make an **invite code**: pick the role, how many times it can be used (1 to 20), and how long it lasts (1 to 30 days). At most 10 codes can be active, and each can be revoked at any time. The person who receives a code enters it on the Members page. Attempts to enter a code are limited to 10 per 15 minutes.
 
 ## Sharing per account and budget (Family)
 
-Owners and admins can limit an account or a budget to selected members, with the share button on its card. Members who are not selected do not see that account, its balance, its transfers, or its transactions, and also do not see it in the forecast, duplicate detection, backup export, or AI agents. Owners and admins always see everything.
+Owners and admins can limit an account or a budget to selected members, with the **Who can see this** button. For an account it is in the account details. For a budget it is on the envelope.
+
+Members who are not selected do not see that account, its balance, its transfers, or its transactions. Savings, goals, and automatic rules that use the account are hidden too, and so is everything about it in the forecast, duplicate detection, backup export, notifications, and AI agents.
+
+Records linked to a limited account can only be changed or deleted by owners and admins. Owners and admins always see everything.

@@ -7,7 +7,18 @@ sidebar:
 
 Menu **Rekening** menunjukkan berapa uang yang ada di setiap tempat: bank, e-wallet, tunai, kartu kredit, investasi, dan lainnya. Tersedia di semua paket. Paket **Gratis** boleh punya **2 rekening aktif**.
 
-![Halaman Rekening dengan saldo dan grafik 30 hari tiap rekening](../../../assets/screens/id/accounts.webp)
+![Halaman Rekening dengan kartu tiap rekening dan rincian rekening yang dipilih](../../../assets/screens/id/accounts.webp)
+
+Tiap rekening tampil sebagai kartu. **Klik kartunya** untuk membuka rincian di sampingnya: grafik saldo 30 hari, **Cocokkan saldo**, **Mutasi**, **Jadikan utama**, ubah, dan arsipkan. Di ponsel rinciannya terbuka di bawah kartu.
+
+## Rekening dan metode
+
+Keduanya kolom terpisah di formulir pemasukan dan pengeluaran:
+
+- **Rekening** adalah tempat uangnya. Saldonya yang bergerak.
+- **Metode** adalah cara membayarnya, misalnya QRIS, transfer, atau debit.
+
+Jadi bayar pakai QRIS dari Mandiri dicatat dengan rekening Mandiri dan metode QRIS. Rekening utama terpilih otomatis. Metode boleh dikosongkan kalau rekeningnya sudah dipilih.
 
 ## Cara saldo dihitung
 
@@ -17,7 +28,7 @@ Saldo tidak kamu ketik terus-menerus. Vaulty menghitungnya dari catatanmu:
 
 Transaksi yang tanggalnya **sebelum** tanggal saldo awal tidak ikut dihitung. Karena itu isi saldo awal dengan saldo yang kamu lihat di aplikasi bank pada tanggal tersebut.
 
-Setiap kartu rekening juga menampilkan **grafik kecil saldo 30 hari terakhir**, lengkap dengan naik atau turunnya.
+Rincian rekening menampilkan **grafik saldo 30 hari terakhir**, lengkap dengan naik atau turunnya.
 
 ## Menambah rekening
 
@@ -25,7 +36,7 @@ Setiap kartu rekening juga menampilkan **grafik kecil saldo 30 hari terakhir**, 
 2. Isi **Nama** (misalnya BCA, GoPay, Tunai), **Jenis**, **Saldo awal**, dan **Per tanggal**.
 3. Simpan.
 
-Nama rekening muncul paling atas di pilihan **Metode** saat kamu mencatat pemasukan atau pengeluaran. Transaksi lama yang metodenya sama dengan nama rekening otomatis ikut terhitung.
+Rekening itu langsung bisa dipilih di kolom **Rekening** saat kamu mencatat pemasukan atau pengeluaran. Transaksi lama yang metodenya sama dengan nama rekening otomatis ikut terhitung.
 
 Kalau kamu sudah lama mencatat, bagian **Metode yang pernah kamu pakai** menawarkan tombol **Jadikan rekening**. Metode tidak otomatis menjadi rekening, karena sebagian hanya cara bayar (misalnya QRIS atau Kartu Debit).
 
@@ -33,7 +44,7 @@ Rekening yang sudah dipakai tidak bisa dihapus, hanya **diarsipkan**. Mengganti 
 
 ### Rekening utama
 
-Rekening utama terpilih otomatis saat kamu mencatat setoran atau penarikan di menu **Tabungan** dan saat mencentang tagihan. Awalnya rekening uang tunai yang paling atas. Untuk menggantinya, klik **Jadikan utama** di kartu rekening lain. Kartu kredit dan rekening investasi tidak bisa jadi rekening utama.
+Rekening utama terpilih otomatis saat kamu mencatat pemasukan, pengeluaran, setoran atau penarikan **Tabungan**, dan saat mencentang tagihan. Awalnya rekening bank, e-wallet, atau tunai yang paling atas. Untuk menggantinya, klik kartu rekening lain, lalu **Jadikan utama**. Kartu kredit dan rekening investasi tidak bisa jadi rekening utama.
 
 ![Formulir Tambah rekening](../../../assets/screens/id/accounts-form.webp)
 
@@ -55,7 +66,7 @@ Kalau kamu sudah mencatat "Top up GoPay" sebagai pengeluaran di BCA dan sebagai 
 
 Kalau saldo di Vaulty berbeda dari aplikasi banknya:
 
-1. Klik **Cocokkan saldo** di kartu rekening.
+1. Klik kartu rekeningnya, lalu **Cocokkan saldo**.
 2. Ketik saldo yang sebenarnya.
 3. Selisihnya dicatat sebagai **penyesuaian**, bukan sebagai pemasukan atau pengeluaran, jadi laporan tetap bersih.
 
@@ -69,7 +80,7 @@ Pilih jenis **Kartu kredit**, lalu isi **limit**, **tanggal cetak tagihan**, dan
 
 Paket **Personal** ke atas bisa menyimpan PDF mutasi dari bank di rekeningnya.
 
-1. Klik **Mutasi** di kartu rekening (tidak ada untuk rekening tunai).
+1. Klik kartu rekeningnya, lalu **Mutasi** (tidak ada untuk rekening tunai).
 2. Pilih bulan, lalu **Unggah** PDF (maksimal 10 MB).
 3. Bulan penuh yang belum punya mutasi ditandai sebagai tombol unggah cepat.
 

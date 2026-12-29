@@ -11,9 +11,9 @@ Open **Subscription** from the plan badge at the top or the account menu. Only t
 
 ## What is on the page
 
-- **Current plan** and its valid-until date (or the trial end).
+- **Current plan**, its valid until date (or the trial end), and what you get.
 - A **Monthly** or **Yearly** switch (yearly = 10 months, 2 months free).
-- Three plan cards: **Free**, **Personal**, and **Family**, with buttons that fit your situation.
+- **Compare plans:** a table of **Free**, **Personal**, and **Family** with the price, number of users, transaction limit, and budget limit, and a button that fits your situation.
 - **Billing details** for invoices.
 - **Payment history** with a download **Invoice** button.
 

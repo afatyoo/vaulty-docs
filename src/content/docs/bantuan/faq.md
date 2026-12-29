@@ -28,3 +28,11 @@ Bisa. Buka Vaulty di browser ponsel dan pilih **pasang aplikasi** (atau tambahka
 ## Bisa dipakai bersama keluarga?
 
 Ya, di paket **Family**: undang anggota (sampai 5 pengguna) dan atur peran tiap anggota.
+
+## Kenapa email notifikasi tidak masuk?
+
+Kalau alamat notifikasimu berbeda dari email akun, alamat itu harus dikonfirmasi dulu. Buka **Pengaturan**, bagian **Notifikasi Email**, lalu klik **Kirim ulang tautan** dan buka tautan di email yang masuk. Lihat [Pengaturan akun](/panduan/pengaturan/#memakai-alamat-selain-email-akunmu).
+
+## Apa bedanya rekening dan metode?
+
+Rekening adalah tempat uangnya, metode adalah cara membayarnya. QRIS dari Mandiri berarti rekening Mandiri, metode QRIS. Lihat [Rekening dan transfer](/panduan/rekening-dan-transfer/#rekening-dan-metode).

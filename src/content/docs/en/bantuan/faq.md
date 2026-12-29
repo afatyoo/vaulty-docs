@@ -28,3 +28,11 @@ Yes. Open Vaulty in your phone's browser and choose **install app** (or add to h
 ## Can I use it with my family?
 
 Yes, on the **Family** plan: invite members (up to 5 users) and set each member's role.
+
+## Why am I not getting notification emails?
+
+If your notification address differs from your account email, it has to be confirmed first. Open **Settings**, go to **Email Notifications**, click **Send the link again**, and open the link in the email. See [Account settings](/en/panduan/pengaturan/#using-an-address-other-than-your-account-email).
+
+## What is the difference between an account and a method?
+
+An account is where the money sits, a method is how you pay. QRIS from Mandiri means the Mandiri account and the QRIS method. See [Accounts and transfers](/en/panduan/rekening-dan-transfer/#account-and-method).

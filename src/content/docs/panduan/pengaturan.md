@@ -5,13 +5,13 @@ sidebar:
   order: 13
 ---
 
-Buka **Pengaturan** dari ikon roda gigi di sisi kiri atau menu akun. Tiap bagian di bawah ini tersusun sebagai baris yang bisa dibuka tutup, klik judulnya untuk membuka.
+Buka **Pengaturan** dari ikon roda gigi di sisi kiri atau menu akun. Pakai **menu bagian** untuk langsung ke pengaturan yang kamu cari: **Keamanan**, **Tampilan**, **Perangkat dan notifikasi**, serta **Data dan akses**.
 
-![Halaman Pengaturan](../../../assets/screens/id/settings.webp)
+![Halaman Pengaturan dengan menu bagian](../../../assets/screens/id/settings.webp)
 
 ## Ganti password
 
-Isi password saat ini, lalu password baru dua kali (minimal 12 karakter dengan huruf besar, huruf kecil, dan angka). Perangkat lain otomatis keluar, perangkat ini tetap masuk.
+Isi password saat ini, lalu password baru dua kali (minimal 12 karakter dengan huruf besar, huruf kecil, dan angka). Perangkat lain otomatis keluar, perangkat ini tetap masuk. Token agen AI yang kamu buat juga dicabut, jadi buat token baru sesudahnya.
 
 **Akun yang dibuat lewat Google** tidak punya kata sandi. Klik **Konfirmasi lewat Google**, pilih akun Google yang sama, lalu buat kata sandi pertamamu. Konfirmasinya berlaku 5 menit, dan dipakai juga untuk passkey dan verifikasi dua langkah.
 
@@ -29,7 +29,7 @@ Daftar perangkat yang sedang masuk. Klik ikon keluar di samping perangkat yang t
 
 ## Pasang sebagai aplikasi
 
-Kartu **Pasang aplikasi** membantu menambahkan Vaulty ke layar utama ponsel atau komputer. Di iPhone, ikuti petunjuk manual yang tampil.
+Bagian **Pasang di layar utama** membantu menambahkan Vaulty ke layar utama ponsel atau komputer. Di iPhone, ikuti petunjuk manual yang tampil.
 
 ## Akses agen AI (MCP)
 
@@ -41,11 +41,19 @@ Buat token untuk menyambungkan asisten AI. Panduan lengkapnya ada di [Menyambung
 
 ![Bagian Notifikasi Email di Pengaturan](../../../assets/screens/id/settings-notifications.webp)
 
-Atur alamat tujuan, lalu nyalakan **Kirim email** untuk pengingat tagihan jatuh tempo, anggaran hampir habis, dan cicilan utang (berapa hari sebelumnya dan ambang anggaran bisa diatur di sini juga).
+Isi alamat tujuan, lalu nyalakan **Kirim email** untuk pengingat tagihan jatuh tempo, anggaran hampir habis, dan cicilan utang (berapa hari sebelumnya dan ambang anggaran bisa diatur di sini juga).
 
 Nyalakan **Email tiap transaksi tercatat** kalau mau dapat email setiap kali mencatat pemasukan atau pengeluaran. Mati secara bawaan. Isi **Nominal minimum** kalau cuma mau dikabari untuk transaksi di atas jumlah tertentu, kosongkan untuk semua nominal.
 
-Tombol **Kirim Email Test** memastikan pengaturan SMTP-nya benar, dan **Periksa Sekarang** memuat ulang daftar peringatan yang sudah dikirim.
+### Memakai alamat selain email akunmu
+
+Kalau alamat tujuannya berbeda dari email akunmu, pemilik alamat itu harus setuju dulu. Vaulty mengirim tautan konfirmasi ke sana, dan notifikasi baru dikirim setelah tautannya dibuka. Tautan berlaku **3 hari**. Selama belum dikonfirmasi ada keterangan di bawah kolom email, dengan tombol **Kirim ulang tautan** (paling banyak 5 kali sehari).
+
+Alamat berbeda yang sudah kamu simpan sebelumnya juga perlu dikonfirmasi satu kali. Email akunmu sendiri yang sudah terverifikasi tidak perlu.
+
+Satu orang menerima paling banyak **50 email notifikasi per hari**. Notifikasi di dalam aplikasi tetap muncul semuanya.
+
+Tombol **Kirim Email Test** mengirim satu email percobaan ke alamat itu, dan **Periksa Sekarang** memuat ulang daftar peringatan yang sudah dikirim.
 
 ## Bahasa, tampilan, dan mata uang
 
@@ -74,7 +82,7 @@ Di **Perangkat dan sesi** ada **Riwayat login** selama 90 hari terakhir, termasu
 
 ![Bagian pasang di layar utama dengan sakelar notifikasi perangkat](../../../assets/screens/id/settings-device.webp)
 
-Di kartu **Pasang aplikasi** ada sakelar **Notifikasi di perangkat ini**. Kalau dinyalakan, notifikasi yang sama dengan lonceng di aplikasi (tagihan jatuh tempo, anggaran hampir habis, insight, target) juga muncul di perangkatmu walau Vaulty tidak dibuka. Isinya hanya judul dan pesan singkat. Sakelarnya per perangkat. Di iPhone dan iPad, pasang Vaulty ke layar utama dulu, lalu buka dari ikon itu. Kalau sakelarnya tidak bisa dinyalakan, berarti notifikasi push belum diaktifkan di server atau izin notifikasi di perangkatmu ditolak.
+Di bagian **Pasang di layar utama** ada sakelar **Notifikasi di perangkat ini**. Kalau dinyalakan, notifikasi yang sama dengan lonceng di aplikasi (tagihan jatuh tempo, anggaran hampir habis, insight, target) juga muncul di perangkatmu walau Vaulty tidak dibuka. Isinya hanya judul dan pesan singkat. Sakelarnya per perangkat. Di iPhone dan iPad, pasang Vaulty ke layar utama dulu, lalu buka dari ikon itu. Kalau sakelarnya tidak bisa dinyalakan, berarti notifikasi push belum diaktifkan di server atau izin notifikasi di perangkatmu ditolak.
 
 ## Ringkasan email (Personal ke atas)
 

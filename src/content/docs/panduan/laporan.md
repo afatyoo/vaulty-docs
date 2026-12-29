@@ -7,15 +7,17 @@ sidebar:
 
 Menu **Laporan** membuat dokumen berisi ringkasan, tabel, dan rincian kategori. Ekspor PDF dan Excel tersedia di paket **Personal** ke atas.
 
-![Halaman Laporan dengan pengaturan periode dan tombol ekspor](../../../assets/screens/id/reports.webp)
+![Halaman Laporan dengan pilihan periode dan pratinjau laporannya](../../../assets/screens/id/reports.webp)
 
 ## Langkah
 
 1. Buka **Laporan**.
 2. Pilih **Periode Laporan**: satu bulan tertentu atau **Semua Periode**.
 3. Di **Data yang Disertakan**, pilih bagian yang diinginkan: **Data Pemasukan**, **Data Pengeluaran**, **Data Anggaran**, dan **Rincian Kategori**.
-4. Lihat **Pratinjau Data** di kanan untuk memastikan jumlah catatannya sesuai.
+4. Periksa pratinjaunya. Bentuknya seperti kertas laporan dan langsung berubah saat pilihanmu berubah. Di sini hanya beberapa baris pertama yang tampil, sisanya ada di file.
 5. Klik **Ekspor PDF** (siap cetak) atau **Ekspor Excel** (bisa diedit).
+
+Tabel pemasukan dan pengeluaran memuat rekening dan metode tiap catatan. Di Excel keduanya ada di kolom terpisah.
 
 Bahasa laporan mengikuti bahasa yang sedang kamu pakai di aplikasi: Indonesia atau Inggris, tidak dicampur.
 

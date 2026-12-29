@@ -7,7 +7,7 @@ sidebar:
 
 **Bills** is for regular expenses such as electricity, internet, and subscriptions, so none slip by. Available on the **Personal** plan and above.
 
-![Bills page with paid and due status](../../../../assets/screens/en/bills.webp)
+![Bills page sorted by due date](../../../../assets/screens/en/bills.webp)
 
 ## Adding a bill
 
@@ -21,13 +21,15 @@ sidebar:
 
 ## Marking it paid
 
-Click the circle to the left of the bill name. The bill becomes **Paid** (struck through), and the payment is recorded as an expense for that month. The amount paid must equal the bill amount. A payment with any other amount is rejected, so a bill cannot be marked paid with the wrong amount.
+Click the circle to the left of the bill name. The bill moves to the **Paid** group, and the payment is recorded as an expense for that month. The amount paid must equal the bill amount. A payment with any other amount is rejected, so a bill cannot be marked paid with the wrong amount.
 
-If you have accounts, choose the one that pays in **Pay from**, above the bill list. Its balance goes down when you tick a bill and comes back when you untick it. Your main account is picked automatically. The balance can go below zero, which means some incoming money has not been recorded yet.
+If you have accounts, choose the one that pays in **Pay from**, near the unpaid amount. Its balance goes down when you tick a bill and comes back when you untick it. Your main account is picked automatically. The balance can go below zero, which means some incoming money has not been recorded yet.
 
-## Reading the summary
+## Reading the order
 
-The four cards at the top show **Total Bills**, **Paid**, **Unpaid**, and **Overdue**. A bill past its due date without payment gets a red **Overdue** label, and bills nearing their due date show up in the **Upcoming bills** card on the dashboard.
+Bills are sorted by due date: **Overdue**, the next 7 days, later, then **Paid**. Each group has its own total, and empty groups are hidden. The day number on the left is the due day. **Unpaid** shows what is still owed that month and how many bills are already paid.
+
+Bills nearing their due date also show up in the **Upcoming bills** card on the dashboard.
 
 ## Bills we found
 

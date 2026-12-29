@@ -11,9 +11,9 @@ Buka **Langganan** dari badge paket di bagian atas atau dari menu akun. Hanya **
 
 ## Yang ada di halaman
 
-- **Paket saat ini** dan tanggal berlakunya (atau akhir trial).
+- **Paket saat ini**, tanggal berlakunya (atau akhir trial), dan apa saja yang kamu dapat.
 - Pemilih **Bulanan** atau **Tahunan** (tahunan = 10 bulan, hemat 2 bulan).
-- Tiga kartu paket: **Gratis**, **Personal**, dan **Family**, dengan tombol sesuai keadaanmu.
+- **Bandingkan paket:** tabel **Gratis**, **Personal**, dan **Family** berisi harga, jumlah pengguna, batas transaksi, dan batas anggaran, dengan tombol sesuai keadaanmu.
 - **Data penagihan** untuk invoice.
 - **Riwayat pembayaran** dengan tombol unduh **Invoice**.
 

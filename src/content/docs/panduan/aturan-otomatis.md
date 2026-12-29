@@ -5,7 +5,7 @@ sidebar:
   order: 9.7
 ---
 
-Paket **Personal** ke atas. Aturannya ada di **Perencanaan**, tab **Aturan Kategori**, bagian **Aturan lanjutan**.
+Paket **Personal** ke atas. Aturannya ada di **Perencanaan**, **Aturan Kategori**, bagian **Aturan lanjutan**.
 
 ## Aturan lanjutan
 
@@ -56,4 +56,4 @@ Saat kamu mengetik nama transaksi dan kategori masih kosong, Vaulty bisa menebak
 - Aturan kategori buatanmu **selalu menang** atas tebakan.
 - Tebakan baru muncul setelah ada minimal **30 transaksi berkategori**, dan hanya kalau keyakinannya cukup tinggi.
 - Perhitungannya berjalan di server Vaulty dari datamu sendiri, tidak dikirim ke layanan luar.
-- Bisa dimatikan lewat sakelar di tab **Aturan Kategori**.
+- Bisa dimatikan lewat sakelar di **Aturan Kategori**.

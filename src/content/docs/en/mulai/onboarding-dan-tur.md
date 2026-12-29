@@ -21,7 +21,7 @@ Every step can be skipped with the button at the top right.
 
 The first time you open the dashboard, Vaulty asks **"Want to see what Vaulty can do?"**.
 
-- **Yes, show me:** the tour runs from the dashboard through each menu, explaining what the menu does, its add button, and how to read its list.
+- **Yes, show me:** the tour runs from the dashboard through each menu, explaining what the menu does, its add button, and how to read the page. In Accounts you see the details of one account, and in Bills how to choose the account that pays.
 - **Maybe later:** you are told the tour can be started again any time.
 
 The tour **fits your plan**: pages outside your plan are skipped, and at the end there is a summary of features on higher plans. A **Skip tour** button is on every step.

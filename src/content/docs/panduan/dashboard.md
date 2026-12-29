@@ -21,7 +21,7 @@ Dashboard adalah halaman pertama setelah masuk. Isinya ringkasan keuangan untuk 
 ## Yang bisa kamu lakukan
 
 1. **Ganti periode** lewat pemilih bulan di bagian atas (misalnya "September 2026"). Semua kartu mengikuti bulan itu.
-2. **Catat transaksi cepat** dengan tombol **Catat baru** di kanan atas, atau tombol **Catat pemasukan** dan **Catat pengeluaran** di kartu saldo.
+2. **Catat transaksi cepat** dengan tombol **Catat baru** di kanan atas, atau tombol **Catat pemasukan** dan **Catat pengeluaran** di kartu saldo. Formulirnya sama dengan yang ada di halaman Pemasukan dan Pengeluaran, termasuk rekening, metode, tag, dan struk.
 3. **Cari** transaksi lewat kotak **Cari** (atau tekan `Ctrl` / `Cmd` + `K`).
 4. Buka **lonceng** untuk melihat notifikasi, misalnya tagihan jatuh tempo atau anggaran hampir habis.
 5. Klik **avatar** di kanan atas untuk membuka menu akun: organisasi, anggota, master data, langganan, pengaturan, dan **Tur produk**.

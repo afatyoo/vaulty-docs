@@ -52,7 +52,7 @@ Minta agenmu, misalnya:
 
 - "Berapa total pengeluaranku bulan ini, dan kategori apa yang terbesar?"
 - "Anggaran mana yang sudah terlampaui?"
-- "Catat pengeluaran kopi Rp 25.000 kategori Makanan."
+- "Catat pengeluaran kopi Rp 25.000 kategori Makanan, dari rekening Mandiri pakai QRIS."
 - "Bagaimana skor kesehatan keuanganku bulan ini, dan apa yang perlu diperbaiki?"
 - "Tagihan mana yang belum lunas bulan ini? Tandai listrik sudah dibayar."
 - "Berapa progres target liburanku, dan berapa yang perlu kusetor per bulan?"
@@ -66,6 +66,8 @@ Permintaan yang mencatat atau mengubah data butuh token dengan akses tulis. Agen
 - **Menghapus** selalu butuh konfirmasi eksplisit (`confirm: true`), dan datanya masuk tong sampah selama 30 hari. Pemulihannya lewat menu Tong sampah di aplikasi.
 - Semua jumlah memakai **mata uang pencatatan** organisasimu, bukan selalu rupiah.
 - Maksimal **60 permintaan per menit** per token dan **10 token aktif** per organisasi.
+- Token dicabut otomatis saat pembuatnya mengganti password, perannya diubah, dikeluarkan, atau kepemilikan organisasi berpindah. Buat token baru sesudahnya.
+- Agen melihat hal yang sama dengan pembuat tokennya. Rekening yang dibatasi untuk dia juga tidak terlihat oleh agennya.
 - Setiap panggilan diperiksa ulang: token belum dicabut atau kedaluwarsa, pembuatnya masih anggota organisasi, dan paketnya masih mencakup MCP.
 - Semua pencatatan lewat MCP tercatat di log aktivitas dengan nama token.
 - Menurunkan paket ke Gratis menutup akses MCP. Token tidak terhapus dan berfungsi lagi saat kamu naik paket.

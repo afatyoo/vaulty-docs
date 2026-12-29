@@ -11,7 +11,7 @@ Menu **Kripto** (paket **Personal** ke atas) menunjukkan harga pasar, grafik, da
 
 ## Pasar dan grafik
 
-- **Daftar pasar** di kanan memuat 20 koin: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, dan ATOM. Gunakan kotak cari untuk menyaringnya, lalu klik koin untuk melihat grafiknya.
+- **Daftar pasar** di kiri (di ponsel, di bawah grafik) memuat 20 koin: BTC, ETH, USDT, USDC, BNB, SOL, XRP, ADA, DOGE, TRX, TON, DOT, LTC, SHIB, AVAX, LINK, POL, XLM, BCH, dan ATOM. Gunakan kotak cari untuk menyaringnya, lalu klik koin untuk melihat grafiknya.
 - **Grafik** bisa berupa **Garis** atau **Lilin** (candlestick dengan volume). Pilih rentang **1H, 1M, 1B, 3B, 1T**, atau **Semua**.
 - Geser grafik ke kiri untuk melihat data lama. Scroll mouse tetap menggulir halaman.
 - Di bawah grafik ada harga tertinggi dan terendah 24 jam, volume, dan perubahan 7 hari.

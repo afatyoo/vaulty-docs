@@ -68,7 +68,7 @@ async function login(browser, lang, acct) {
   const page = await context.newPage();
   await page.setViewport({ width: 1440, height: 900 });
   page.on('dialog', (d) => d.accept());
-  await page.evaluateOnNewDocument((lang) => { try { localStorage.setItem('finance-language', JSON.stringify({ state: { language: lang }, version: 0 })); } catch { /* abaikan */ } }, lang);
+  await page.evaluateOnNewDocument((lang) => { try { localStorage.setItem('finance-language', JSON.stringify({ state: { language: lang }, version: 0 })); localStorage.setItem('vaulty.whatsNewSeen', 'page-layouts'); } catch { /* abaikan */ } }, lang);
   sql('DELETE FROM auth_rate_limits;');
   await page.goto(`${APP}/login`, { waitUntil: 'networkidle0' });
   const inputs = await page.$$('input');
@@ -123,6 +123,18 @@ async function run(lang) {
   const acct = accounts[lang]; const d = L[lang]; const t = d.t;
   const page = await login(browser, lang, acct);
   if (sql(`SELECT COUNT(*) FROM accounts WHERE organization_id='${acct.org}';`) === '0') await seed(page, lang, acct);
+  // Isi bulan berjalan dari pola bulan lalu, dan beri contoh bayar QRIS dari
+  // rekening bank, supaya halaman bulanan tidak kosong. Sekali per bulan.
+  const ym = (n) => { const x = new Date(now.getFullYear(), now.getMonth() - n, 1); return `${x.getFullYear()}-${pad(x.getMonth() + 1)}`; };
+  if (sql(`SELECT COUNT(*) FROM incomes WHERE organization_id='${acct.org}' AND bulan='${ym(0)}';`) === '0') {
+    for (const [table, name, from] of [['incomes', 'sumber', 1], ['expenses', 'nama', 23]]) {
+      const cols = `kategori,metode,jumlah,catatan,organization_id,account_id`;
+      sql(`INSERT INTO ${table} (id,user_id,tanggal,bulan,${name},${cols}) SELECT UUID(),user_id,CONCAT('${ym(0)}',SUBSTRING(tanggal,8)),'${ym(0)}',${name},${cols} FROM ${table} WHERE organization_id='${acct.org}' AND bulan='${ym(1)}' AND saving_id IS NULL AND CAST(RIGHT(tanggal,2) AS UNSIGNED) BETWEEN ${from} AND ${now.getDate()};`);
+    }
+    sql(`UPDATE expenses SET metode='QRIS', account_id=(SELECT id FROM accounts WHERE organization_id='${acct.org}' AND name='BCA' LIMIT 1) WHERE organization_id='${acct.org}' AND bulan='${ym(0)}' AND metode='BCA' AND kategori IN ('${d.food}','${d.transport}','${d.shop}');`);
+  }
+  // Panel transaksi ganda menutupi daftar hariannya, jadi ditandai bukan ganda.
+  for (const type of ['income', 'expense']) for (const x of (await api(page, 'GET', `/duplicates?type=${type}`)) ?? []) await api(page, 'POST', '/duplicates/dismiss', { type, a: x.first.id, b: x.second.id });
   const out = (name) => join(process.cwd(), 'src/assets/screens', lang, `${name}.webp`);
   const save = async (buf, name) => { if (await page.evaluate(() => /Terlalu banyak permintaan|Too many requests/i.test(document.body.innerText))) throw new Error('kena batas permintaan'); await sharp(buf).webp({ quality: 82 }).toFile(out(name)); console.log(`  ✓ ${lang}/${name}`); };
   // Tombol bantuan melayang disembunyikan supaya tidak menutupi isi.
@@ -160,12 +172,12 @@ async function run(lang) {
     'crypto-holdings': async () => { await visit('/crypto', 4000); await click(t.addAsset, 'main'); await sleep(600); await save(await page.screenshot({ type: 'png' }), 'crypto-form'); },
     documents: async () => { await visit('/documents'); await save(await page.screenshot({ type: 'png' }), 'documents'); },
     'documents-form': async () => { await visit('/documents'); await click(t.upload, 'main'); await page.type('#doc-title', d.docs[0][0]); await save(await page.screenshot({ type: 'png' }), 'documents-form'); },
-    rules: async () => { await visit('/planning'); const tabs = await page.$$('[role=tab]'); await tabs[2].click(); await sleep(1000); await section(t.advanced, 'rules-advanced', { up: '.space-y-3', maxH: 900 });
-      await click(t.rule, 'main'); await section(t.advanced, 'rules-form', { up: '.space-y-3', maxH: 760 }); },
+    rules: async () => { await visit('/planning'); const tabs = await page.$$('[role=tab]'); await tabs[2].click(); await sleep(1000); await section(t.advanced, 'rules-advanced', { up: 'section', maxH: 900 });
+      await click(t.rule, 'main'); await section(t.advanced, 'rules-form', { up: 'section', maxH: 900 }); },
     tags: async () => { await visit('/tags'); await save(await page.screenshot({ type: 'png' }), 'tags'); },
     split: async () => { await visit('/expense', 2000); 
       // Contoh yang mewakili: satu struk belanja dipecah ke dua kategori.
-      await page.evaluate((name, label) => [...document.querySelectorAll('tr')].find((x) => x.innerText.includes(name))?.querySelector(`button[title="${label}"]`)?.click(), d.groceries, t.split); await sleep(900);
+      await page.evaluate((name, label) => [...document.querySelectorAll('main button')].find((x) => x.getAttribute('aria-label') === `${label}: ${name}`)?.click(), d.groceries, t.split); await sleep(900);
       const parts = await page.$$('[role=dialog] input');
       const total = Number(sql(`SELECT ROUND(jumlah) FROM expenses WHERE organization_id='${acct.org}' AND nama='${d.groceries}' ORDER BY tanggal DESC LIMIT 1;`));
       for (const [i, v] of [total - 250000, 250000].entries()) { await parts[i].evaluate((e) => { e.focus(); e.select(); }); await page.keyboard.type(String(v)); }
@@ -174,16 +186,15 @@ async function run(lang) {
       await save(await page.screenshot({ type: 'png' }), 'expense-split'); },
     insight: async () => { await api(page, 'POST', '/smart-insights/refresh', {}); await visit('/insights', 2500); await section(t.smart, 'insights-smart', { up: '.glass-card' }); },
     bills: async () => { await api(page, 'POST', '/bill-suggestions/detect', {}); await visit('/bills', 2000); await section(t.bills, 'bills-suggestions', { up: 'section' }); await section(t.calendar, 'bills-calendar'); },
-    targets: async () => { await visit('/targets', 2500); await section(d.emergency, 'targets-shared', { has: t.set, maxH: 1200 }); await section(t.set, 'targets-allocation'); },
+    targets: async () => { await visit('/targets', 2500); await click(d.emergency, 'main'); await section(d.emergency, 'targets-shared', { has: t.set, maxH: 1200 }); await section(t.set, 'targets-allocation'); },
     loan: async () => { await visit('/planning'); const tabs = await page.$$('[role=tab]'); await tabs[1].click(); await sleep(900); await click(t.sim, 'main'); const f = await page.$$('[role=dialog] input'); for (const [i, v] of ['20000000', '12', '24'].entries()) if (f[i]) { await f[i].evaluate((e) => { e.focus(); e.select(); }); await page.keyboard.type(v); } await sleep(600); await save(await page.screenshot({ type: 'png' }), 'planning-loan'); },
     worth: async () => { await visit('/planning', 3000); await save(await page.screenshot({ type: 'png' }), 'planning-worth'); },
-    merchants: async () => { await visit('/reports', 2000); await section(t.merchants, 'reports-merchants', { up: '.border' }); },
+    merchants: async () => { await visit('/reports', 2000); await section(t.merchants, 'reports-merchants', { up: 'section' }); },
     settings: async () => {
       await visit('/settings'); await save(await page.screenshot({ type: 'png' }), 'settings');
-      for (const [index, name] of [[1, 'settings-security'], [2, 'settings-sessions'], [3, 'settings-device'], [4, 'settings-mcp'], [5, 'settings-notifications'], [6, 'settings-backup'], [7, 'settings-support']]) {
-        await visit('/settings', 1000);
-        const heads = await page.$$('main h3 button'); await heads[index].click(); await sleep(1300);
-        const el = (await page.evaluateHandle((h) => h.closest('h3').parentElement, heads[index])).asElement();
+      for (const [id, name] of [['tfa', 'settings-security'], ['sessions', 'settings-sessions'], ['install', 'settings-device'], ['agent', 'settings-mcp'], ['notifications', 'settings-notifications'], ['backup', 'settings-backup'], ['support', 'settings-support']]) {
+        const el = await page.$(`main #${id}`);
+        if (!el) { console.log(`  ! ${lang}/${name}: bagian ${id} tidak ada`); continue; }
         // Pembaca docs memakai alamat produksi, bukan alamat lokal.
         await el.evaluate((e) => { const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); while (w.nextNode()) w.currentNode.textContent = w.currentNode.textContent.replaceAll('http://localhost:3030', 'https://apps.vaulty.id'); });
         const box = await el.evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; });
@@ -192,7 +203,7 @@ async function run(lang) {
     },
     // Hanya bila diminta lewat nama: gambar ini biasanya dari capture-screens.mjs.
     subscription: async () => { if (!only) return; await visit('/subscription'); await page.evaluate(() => [...document.querySelectorAll('div,p')].filter((n) => /simulasi pembayaran|simulation mode/i.test(n.innerText) && n.innerText.length < 120).forEach((n) => { n.style.display = 'none'; })); await save(await page.screenshot({ type: 'png', fullPage: true }), 'subscription'); },
-    passkey: async () => { await visit('/settings', 1000); const heads = await page.$$('main h3 button'); await heads[1].click(); await sleep(1000); await click(t.addPasskey, 'main'); await save(await page.screenshot({ type: 'png' }), 'settings-passkey'); },
+    passkey: async () => { await visit('/settings', 1000); await page.evaluate(() => document.querySelector('main #tfa')?.scrollIntoView()); await sleep(600); await click(t.addPasskey, 'main'); await save(await page.screenshot({ type: 'png' }), 'settings-passkey'); },
   };
   for (const [name, fn] of Object.entries(shots)) if (!only || only.includes(name)) try { await fn(); } catch (e) { console.log(`  ! ${lang}/${name}: ${e.message}`); }
 }

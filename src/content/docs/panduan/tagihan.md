@@ -7,7 +7,7 @@ sidebar:
 
 **Tagihan** untuk pengeluaran rutin seperti listrik, internet, dan langganan, supaya tidak ada yang terlewat. Tersedia di paket **Personal** ke atas.
 
-![Halaman Tagihan dengan status lunas dan jatuh tempo](../../../assets/screens/id/bills.webp)
+![Halaman Tagihan yang diurutkan menurut jatuh tempo](../../../assets/screens/id/bills.webp)
 
 ## Menambah tagihan
 
@@ -21,13 +21,15 @@ sidebar:
 
 ## Menandai lunas
 
-Klik lingkaran di kiri nama tagihan. Tagihan berubah **Sudah Dibayar** (dicoret), dan pembayarannya dicatat sebagai pengeluaran bulan itu. Jumlah yang dibayar harus sama dengan jumlah tagihan. Pembayaran dengan nominal lain ditolak, jadi tagihan tidak bisa ditandai lunas dengan jumlah yang salah.
+Klik lingkaran di kiri nama tagihan. Tagihan pindah ke kelompok **Sudah Dibayar**, dan pembayarannya dicatat sebagai pengeluaran bulan itu. Jumlah yang dibayar harus sama dengan jumlah tagihan. Pembayaran dengan nominal lain ditolak, jadi tagihan tidak bisa ditandai lunas dengan jumlah yang salah.
 
-Kalau kamu punya rekening, pilih yang membayar di **Bayar dari**, di atas daftar tagihan. Saldonya berkurang saat tagihan dicentang dan kembali saat centangnya dibatalkan. Rekening utama terpilih otomatis. Saldo boleh menjadi minus, tandanya ada uang masuk yang belum kamu catat.
+Kalau kamu punya rekening, pilih yang membayar di **Bayar dari**, di dekat jumlah yang belum dibayar. Saldonya berkurang saat tagihan dicentang dan kembali saat centangnya dibatalkan. Rekening utama terpilih otomatis. Saldo boleh menjadi minus, tandanya ada uang masuk yang belum kamu catat.
 
-## Membaca ringkasan
+## Membaca urutannya
 
-Empat kartu di atas menunjukkan **Total Tagihan**, **Sudah Dibayar**, **Belum Dibayar**, dan **Terlambat**. Tagihan yang lewat jatuh tempo tanpa pembayaran diberi label merah **Terlambat**, dan tagihan yang mendekati jatuh tempo muncul di kartu **Tagihan mendatang** di dashboard.
+Tagihan disusun menurut jatuh tempo: **Terlambat**, 7 hari ke depan, nanti, lalu **Sudah Dibayar**. Tiap kelompok punya totalnya, dan kelompok yang kosong tidak ditampilkan. Angka tanggal di kiri adalah hari jatuh temponya. **Belum Dibayar** menunjukkan sisa yang masih harus dibayar bulan itu dan berapa tagihan yang sudah lunas.
+
+Tagihan yang mendekati jatuh tempo juga muncul di kartu **Tagihan mendatang** di dashboard.
 
 ## Tagihan yang kami temukan
 

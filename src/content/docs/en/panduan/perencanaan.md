@@ -5,21 +5,21 @@ sidebar:
   order: 9
 ---
 
-The **Planning** menu has four tabs. Debts and rules are on the **Personal** plan and above.
+The **Planning** menu has four sections: **Net Worth**, **Debt & Receivables**, **Category Rules**, and **Activity History**. Click a name to open it. Debts and rules are on the **Personal** plan and above.
 
 ## Net Worth
 
-![Net Worth tab with assets and liabilities](../../../../assets/screens/en/planning-worth.webp)
+![Net Worth section with assets and liabilities](../../../../assets/screens/en/planning-worth.webp)
 
-Record **assets** (bank savings, mutual funds, gold, vehicles) and **liabilities** (debts). The cards at the top show **Total Assets**, **Total Liabilities**, and **Net Worth** (assets minus liabilities).
+Record **assets** (bank savings, mutual funds, gold, vehicles) and **liabilities** (debts). The top shows your **Net worth**, then a breakdown of **What you own** and **What you owe**.
 
-1. Choose **Asset** or **Liability**.
+1. Under **Add an asset or liability**, choose **Asset** or **Liability**.
 2. Fill in **Name**, **Category**, **Amount**, and the value date.
 3. Click **Add**. Update the values regularly so the numbers stay right.
 
 ## Debt & Receivables
 
-![Debt and Receivables tab with the Record Payment button](../../../../assets/screens/en/planning-debts.webp)
+![Debt and Receivables section with the Record Payment button](../../../../assets/screens/en/planning-debts.webp)
 
 1. Choose **I Owe** (you owe money) or a receivable (someone owes you).
 2. Fill in **Name**, **Principal** (the starting amount), the remaining amount, and the due date.
@@ -28,7 +28,7 @@ Record **assets** (bank savings, mutual funds, gold, vehicles) and **liabilities
 
 ## Category Rules
 
-![Category Rules tab](../../../../assets/screens/en/planning-rules.webp)
+![Category Rules section](../../../../assets/screens/en/planning-rules.webp)
 
 Rules fill in the category automatically from keywords in the description. For example, the word "Ride" always goes to the Transport category. Create rules for transactions that repeat often so recording is faster.
 
@@ -38,13 +38,13 @@ A record of every change in the organization: who added, changed, or deleted wha
 
 ## Net worth breakdown
 
-Net worth is worked out from your account balances, the assets you record, **crypto**, and receivables, minus credit card balances, liabilities, and remaining debt. A credit card in the negative counts as a liability. This tab also lists your credit cards (used, remaining limit, statement and due dates) and a chart of your asset values over time. Crypto values are tracked in the [Crypto](/en/panduan/kripto/) menu.
+Net worth is worked out from your account balances, the assets you record, **crypto**, and receivables, minus credit card balances, liabilities, and remaining debt. A credit card in the negative counts as a liability. This section also lists your credit cards (used, remaining limit, statement and due dates) and a chart of your asset values over time. Crypto values are tracked in the [Crypto](/en/panduan/kripto/) menu.
 
 ## Loan simulator
 
 ![Loan simulator dialog with the payment schedule](../../../../assets/screens/en/planning-loan.webp)
 
-On the **Debts & Receivables** tab, the **Loan simulator** button opens a calculator, and the **Simulate** button on each debt opens it with the remaining principal and rate already filled in.
+In the **Debt & Receivables** section, the **Loan simulator** button opens a calculator, and the **Simulate** button on each debt opens it with the remaining principal and rate already filled in.
 
 1. Enter the **remaining principal**, **yearly interest**, and the **term** in months.
 2. Pick the interest method: **effective or annuity** (mortgages and most banks) or **flat** (vehicles, personal loans, installments).

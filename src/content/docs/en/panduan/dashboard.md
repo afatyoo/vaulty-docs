@@ -21,7 +21,7 @@ The dashboard is the first page after you sign in. It summarizes your finances f
 ## What you can do
 
 1. **Change the period** with the month picker at the top (for example "September 2026"). Every card follows that month.
-2. **Record quickly** with the **New entry** button at the top right, or the **Add income** and **Add expense** buttons on the balance card.
+2. **Record quickly** with the **New entry** button at the top right, or the **Add income** and **Add expense** buttons on the balance card. The form is the same as on the Income and Expenses pages, including account, method, tags, and receipt.
 3. **Search** transactions with the **Search** box (or press `Ctrl` / `Cmd` + `K`).
 4. Open the **bell** to see notifications, such as bills coming due or a budget nearly used up.
 5. Click your **avatar** at the top right for the account menu: organization, members, master data, subscription, settings, and **Product tour**.
