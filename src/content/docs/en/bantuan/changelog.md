@@ -5,6 +5,13 @@ sidebar:
   order: 4
 ---
 
+## December 30, 2026
+
+**Fixed**
+- **Pages are easier to read.** Figures, lists, and charts now sit on white panels, apart from the page background. Gray and orange text is darker too.
+- **Savings with no money left** show as small buttons under the **Zero balance** label.
+- **Spending Insights** shows the category list and its chart in one panel, and **Insights for you** now spans the page.
+
 ## December 29, 2026
 
 **New**
