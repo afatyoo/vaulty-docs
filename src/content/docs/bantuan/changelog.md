@@ -11,6 +11,7 @@ sidebar:
 - **Halaman lebih gampang dibaca.** Angka, daftar, dan grafik sekarang ada di panel putih, terpisah dari latar halaman. Warna teks abu-abu dan oranye juga digelapkan.
 - **Tabungan bersaldo nol** tampil sebagai tombol kecil di bawah label **Saldo nol**.
 - **Halaman Kemana Uang Saya** menampilkan daftar kategori dan diagramnya dalam satu panel, dan **Insight untuk kamu** sekarang selebar halaman.
+- **Saldo di Dashboard langsung berubah** setelah kamu mencatat pemasukan atau pengeluaran. Kekayaan bersih dan prakiraan ikut diperbarui. Sebelumnya halaman perlu dimuat ulang.
 
 ## 29 Desember 2026
 
