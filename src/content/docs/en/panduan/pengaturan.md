@@ -94,6 +94,27 @@ Under **Email notifications**, choose **Summary email**: **Off** (default), **We
 
 Owners and admins can open the backup section and download everything as one JSON file. It contains transactions, accounts, budgets, bills, savings, debts, and other records your plan can open. Uploaded files are not included, download them as a ZIP from the Documents page. The backup is not encrypted, so keep it somewhere safe.
 
+### Restoring from a backup file
+
+Restoring **replaces every record in the organization** with the contents of the backup file, including records other members made. It does not merge with your current records. Only owners and admins can do it.
+
+1. Under **Data backup**, click **Restore from backup** and pick a JSON file from Vaulty (up to **5 MB**).
+2. Check the summary: the backup date, the range of transactions, the number of records, and the **What you will lose** section.
+3. Type **RESTORE**, then click **Replace all and restore**.
+4. Vaulty first downloads a backup of your current records, then replaces them. Do not close the page until it is done. Make sure the downloaded file was saved. If you picked the wrong backup, restore from that file.
+5. Click **Open Dashboard**.
+
+What happens to uploaded files:
+
+- **Receipt photos are deleted permanently** and are not in the JSON backup. If you still need them, click **Download all files (ZIP)** in the same dialog before you restore.
+- **Family documents and account statements stay.** Links from documents to assets or bills are removed, so link them again if you need to. Statements only show again if their account is in the backup file.
+
+Plan limits still apply. On the Free plan, a file with savings, goals, bills, debts, or crypto holdings is rejected. So is a file with more than 50 transactions or 3 budget categories in one month. If the file is rejected, your current records do not change.
+
+If you used a higher plan before, savings, bills, or debts that are locked now are deleted by the restore too. They are also missing from the backup that is downloaded automatically.
+
+If the connection drops during the restore, reload the page and check your records before you try again.
+
 ## Support access
 
 ![Support access section in Settings](../../../../assets/screens/en/settings-support.webp)

@@ -5,6 +5,18 @@ sidebar:
   order: 4
 ---
 
+## December 31, 2026
+
+**New**
+- **Restore from a backup file.** Owners and admins can restore a JSON file in Settings, under **Data backup**. All organization records are replaced and receipt photos are deleted, while family documents and account statements stay. A backup of your current records is downloaded automatically first. See [how to do it](/en/panduan/pengaturan/#restoring-from-a-backup-file).
+- **A prompt for your first record on the Dashboard.** The card shows until there is one income or expense.
+- **Reminder emails to start recording.** Up to two emails, about 1 and 3 days after your email is verified, only if nothing has been recorded. Each email has a link to stop them.
+- **New Year gift.** Accounts registered before January 1, 2027 can get 30 free days of the Personal plan. See [how to claim it](/en/panduan/langganan/#new-year-gift-2027).
+
+**Fixed**
+- **Reminders for bills due early in the month.** They now arrive from the end of the previous month, and bills due on the 29th to 31st are also reminded in shorter months. Bills you have already paid no longer trigger a reminder.
+- **Statement archive after a restore.** Archived statements stay linked to their account even if the same backup is restored more than once.
+
 ## December 30, 2026
 
 **Fixed**

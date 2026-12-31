@@ -18,6 +18,10 @@ Setiap akun baru mendapat **trial 14 hari** tanpa kartu. Setelah verifikasi (ata
 Semua email dari Vaulty dikirim ke alamat yang terdaftar di akunmu. Kalau email verifikasi tidak masuk, cek folder spam, lalu minta kirim ulang dari halaman masuk.
 :::
 
+### Email pengingat mencatat
+
+Kalau belum ada pemasukan atau pengeluaran yang dicatat, Vaulty mengirim paling banyak dua email pengingat, sekitar 1 hari dan 3 hari setelah emailmu terverifikasi. Data contoh tidak dihitung sebagai catatan. Setelah ada catatan, pengingatnya tidak dikirim lagi. Tiap email punya tautan untuk menghentikannya.
+
 ## Masuk
 
 Masuk memakai email atau username dan password, atau tombol Google. Kalau kamu mengaktifkan [verifikasi dua langkah](#keamanan-akun), kamu juga diminta kode dari aplikasi authenticator.
