@@ -38,7 +38,7 @@ Fill in **Name on invoice**, **Billing email**, **Address**, and **Tax ID** (opt
 Owners whose account was registered before January 1, 2027 can receive 30 free days of the Personal plan. The offer is sent by email and shown as a card on the Dashboard.
 
 1. Click **Claim your gift** in the email, or **See your gift** on the Dashboard, and sign in if asked.
-2. Check the end date, then click **Claim now**.
+2. Check the end date, then click **Claim my gift**.
 
 - You have 14 days to claim, and the deadline is in the email. The 30 days start when you claim.
 - No card is needed and nothing is charged automatically. After that your account returns to the Free plan and your records stay.

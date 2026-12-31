@@ -15,6 +15,7 @@ sidebar:
 
 **Diperbaiki**
 - **Pengingat tagihan awal bulan.** Tagihan yang jatuh tempo di awal bulan sekarang diingatkan sejak akhir bulan sebelumnya, dan tagihan tanggal 29 sampai 31 tetap diingatkan di bulan yang lebih pendek. Tagihan yang sudah dibayar tidak diingatkan lagi.
+- **Email pengingat perpanjangan.** Email ini sekarang dikirim paling banyak satu kali sehari. Sebelumnya email yang sama bisa terkirim setiap jam menjelang dan setelah masa langganan habis.
 - **Arsip mutasi setelah pemulihan.** Arsipnya tetap terhubung ke rekeningnya walau backup yang sama dipulihkan lebih dari sekali.
 
 ## 30 Desember 2026

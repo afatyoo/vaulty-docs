@@ -15,6 +15,7 @@ sidebar:
 
 **Fixed**
 - **Reminders for bills due early in the month.** They now arrive from the end of the previous month, and bills due on the 29th to 31st are also reminded in shorter months. Bills you have already paid no longer trigger a reminder.
+- **Renewal reminder emails.** They are now sent at most once a day. Before, the same email could go out every hour around the end of a subscription.
 - **Statement archive after a restore.** Archived statements stay linked to their account even if the same backup is restored more than once.
 
 ## December 30, 2026

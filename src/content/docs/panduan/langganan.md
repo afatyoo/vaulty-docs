@@ -38,7 +38,7 @@ Isi **Nama pada invoice**, **Email penagihan**, **Alamat**, dan **NPWP** (opsion
 Pemilik akun yang terdaftar sebelum 1 Januari 2027 bisa menerima 30 hari paket Personal gratis. Tawarannya dikirim lewat email dan tampil sebagai kartu di Dashboard.
 
 1. Klik **Klaim hadiah** di email, atau **Lihat hadiah** di Dashboard, lalu masuk kalau diminta.
-2. Periksa tanggal berakhirnya, lalu klik **Klaim sekarang**.
+2. Periksa tanggal berakhirnya, lalu klik **Klaim hadiahku**.
 
 - Batas klaimnya 14 hari dan tertulis di email. Masa 30 harinya dihitung sejak kamu klaim.
 - Tidak perlu kartu dan tidak ada tagihan otomatis. Setelah selesai, akunmu kembali ke paket Gratis dan catatanmu tetap ada.
