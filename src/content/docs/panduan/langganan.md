@@ -35,14 +35,14 @@ Isi **Nama pada invoice**, **Email penagihan**, **Alamat**, dan **NPWP** (opsion
 
 ## Hadiah tahun baru 2027
 
-Pemilik akun yang terdaftar sebelum 1 Januari 2027 bisa menerima 30 hari paket Personal gratis. Tawarannya dikirim lewat email dan tampil sebagai kartu di Dashboard.
+Pemilik akun bisa mengklaim 30 hari paket Personal gratis dari 1 sampai 14 Januari 2027, termasuk yang baru mendaftar di tanggal itu. Tawarannya tampil sebagai kartu di Dashboard. Emailmu harus sudah diverifikasi.
 
-1. Klik **Klaim hadiah** di email, atau **Lihat hadiah** di Dashboard, lalu masuk kalau diminta.
-2. Periksa tanggal berakhirnya, lalu klik **Klaim sekarang**.
+1. Klik **Lihat hadiah** di Dashboard, atau **Klaim hadiah** di email kalau kamu menerimanya.
+2. Periksa tanggal berakhirnya, lalu klik **Klaim hadiahku**.
 
-- Batas klaimnya 14 hari dan tertulis di email. Masa 30 harinya dihitung sejak kamu klaim.
+- Klaim paling lambat 14 Januari 2027 pukul 23.59 WIB. Masa 30 harinya dihitung sejak kamu klaim.
 - Tidak perlu kartu dan tidak ada tagihan otomatis. Setelah selesai, akunmu kembali ke paket Gratis dan catatanmu tetap ada.
-- Kalau kamu sudah berlangganan, masa aktif paketmu ditambah 30 hari.
+- Kalau kamu sudah berlangganan atau masih masa trial, masa aktifnya ditambah 30 hari.
 - Kalau ada pembayaran naik paket yang belum selesai, selesaikan dulu atau tunggu sampai kedaluwarsa.
 - Kalau kamu membayar paket saat masa gratis masih berjalan, paket berbayarnya mulai hari itu juga dan sisa hari gratisnya tidak ditambahkan.
-- Hadiah diklaim satu kali, hanya oleh pemilik akun.
+- Satu kali per orang, hanya oleh pemilik akun. Kalau kamu punya beberapa organisasi, hadiahnya untuk organisasi yang paling lama.

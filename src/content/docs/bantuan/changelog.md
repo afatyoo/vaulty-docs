@@ -11,10 +11,11 @@ sidebar:
 - **Pulihkan dari berkas backup.** Pemilik dan admin bisa memulihkan berkas JSON di Pengaturan, bagian **Backup data**. Semua catatan organisasi diganti dan foto struk dihapus, sedangkan dokumen keluarga dan arsip mutasi tetap ada. Backup catatan yang sekarang diunduh otomatis lebih dulu. Lihat [caranya](/panduan/pengaturan/#memulihkan-dari-berkas-backup).
 - **Ajakan mencatat pertama di Dashboard.** Kartunya tampil sampai ada satu pemasukan atau pengeluaran.
 - **Email pengingat mencatat.** Paling banyak dua email, sekitar 1 dan 3 hari setelah emailmu terverifikasi, hanya kalau belum ada yang dicatat. Tiap email punya tautan untuk menghentikannya.
-- **Hadiah tahun baru.** Akun yang terdaftar sebelum 1 Januari 2027 bisa mendapat 30 hari paket Personal gratis. Lihat [cara klaimnya](/panduan/langganan/#hadiah-tahun-baru-2027).
+- **Hadiah tahun baru.** Pengguna lama dan yang baru mendaftar bisa mengklaim 30 hari paket Personal gratis dari 1 sampai 14 Januari 2027. Lihat [cara klaimnya](/panduan/langganan/#hadiah-tahun-baru-2027).
 
 **Diperbaiki**
 - **Pengingat tagihan awal bulan.** Tagihan yang jatuh tempo di awal bulan sekarang diingatkan sejak akhir bulan sebelumnya, dan tagihan tanggal 29 sampai 31 tetap diingatkan di bulan yang lebih pendek. Tagihan yang sudah dibayar tidak diingatkan lagi.
+- **Email pengingat perpanjangan.** Email ini sekarang dikirim paling banyak satu kali sehari. Sebelumnya email yang sama bisa terkirim setiap jam menjelang dan setelah masa langganan habis.
 - **Arsip mutasi setelah pemulihan.** Arsipnya tetap terhubung ke rekeningnya walau backup yang sama dipulihkan lebih dari sekali.
 
 ## 30 Desember 2026

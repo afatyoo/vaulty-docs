@@ -35,14 +35,14 @@ Fill in **Name on invoice**, **Billing email**, **Address**, and **Tax ID** (opt
 
 ## New Year gift 2027
 
-Owners whose account was registered before January 1, 2027 can receive 30 free days of the Personal plan. The offer is sent by email and shown as a card on the Dashboard.
+Account owners can claim 30 free days of the Personal plan from January 1 to 14, 2027, including anyone who signs up on those dates. The offer shows as a card on the Dashboard. Your email must be verified.
 
-1. Click **Claim your gift** in the email, or **See your gift** on the Dashboard, and sign in if asked.
-2. Check the end date, then click **Claim now**.
+1. Click **See your gift** on the Dashboard, or **Claim your gift** in the email if you received one.
+2. Check the end date, then click **Claim my gift**.
 
-- You have 14 days to claim, and the deadline is in the email. The 30 days start when you claim.
+- Claim it by January 14, 2027 at 23:59 WIB (UTC+7). The 30 days start when you claim.
 - No card is needed and nothing is charged automatically. After that your account returns to the Free plan and your records stay.
-- If you already have a subscription, your current plan gets 30 extra days.
+- If you already have a subscription or are still in your trial, it gets 30 extra days.
 - If an upgrade payment is still pending, finish it first or wait until it expires.
 - If you pay for a plan during the free period, the paid plan starts that day and the remaining free days are not added.
-- The gift can be claimed once, by the account owner only.
+- One gift per person, claimed by the account owner only. If you have several organizations, the gift goes to the oldest one.
