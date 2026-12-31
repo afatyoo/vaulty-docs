@@ -32,3 +32,17 @@ Klik tombol turun paket pada paket yang lebih rendah. Perubahannya berlaku di **
 ## Data penagihan dan invoice
 
 Isi **Nama pada invoice**, **Email penagihan**, **Alamat**, dan **NPWP** (opsional), lalu **Simpan data penagihan**. Data ini muncul di invoice berikutnya. Unduh invoice PDF lewat tombol **Invoice** di **Riwayat pembayaran**.
+
+## Hadiah tahun baru 2027
+
+Pemilik akun yang terdaftar sebelum 1 Januari 2027 bisa menerima 30 hari paket Personal gratis. Tawarannya dikirim lewat email dan tampil sebagai kartu di Dashboard.
+
+1. Klik **Klaim hadiah** di email, atau **Lihat hadiah** di Dashboard, lalu masuk kalau diminta.
+2. Periksa tanggal berakhirnya, lalu klik **Klaim sekarang**.
+
+- Batas klaimnya 14 hari dan tertulis di email. Masa 30 harinya dihitung sejak kamu klaim.
+- Tidak perlu kartu dan tidak ada tagihan otomatis. Setelah selesai, akunmu kembali ke paket Gratis dan catatanmu tetap ada.
+- Kalau kamu sudah berlangganan, masa aktif paketmu ditambah 30 hari.
+- Kalau ada pembayaran naik paket yang belum selesai, selesaikan dulu atau tunggu sampai kedaluwarsa.
+- Kalau kamu membayar paket saat masa gratis masih berjalan, paket berbayarnya mulai hari itu juga dan sisa hari gratisnya tidak ditambahkan.
+- Hadiah diklaim satu kali, hanya oleh pemilik akun.

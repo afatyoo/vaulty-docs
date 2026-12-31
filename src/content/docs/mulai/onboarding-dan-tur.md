@@ -17,6 +17,8 @@ Saat pertama kali masuk, kamu melewati lima langkah singkat:
 
 Semua langkah bisa dilewati lewat tombol di pojok kanan atas.
 
+Kalau langkah transaksi pertama dilewati, Dashboard menampilkan kartu **Catat transaksi pertamamu**. Kartu itu hilang setelah ada satu pemasukan atau pengeluaran. Data contoh tidak dihitung. Vaulty juga bisa mengirim [email pengingat](/mulai/daftar-dan-masuk/#email-pengingat-mencatat).
+
 ## Tur produk
 
 Pertama kali kamu membuka dashboard, Vaulty bertanya **"Mau lihat fitur-fitur Vaulty?"**.

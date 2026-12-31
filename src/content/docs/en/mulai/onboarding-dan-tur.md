@@ -17,6 +17,8 @@ The first time you sign in you go through five short steps:
 
 Every step can be skipped with the button at the top right.
 
+If you skip the first transaction, the Dashboard shows a **Record your first transaction** card. The card goes away once there is one income or expense. Sample data does not count. Vaulty may also send [reminder emails](/en/mulai/daftar-dan-masuk/#reminder-emails-to-start-recording).
+
 ## Product tour
 
 The first time you open the dashboard, Vaulty asks **"Want to see what Vaulty can do?"**.

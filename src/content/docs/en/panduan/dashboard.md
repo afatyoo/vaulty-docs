@@ -18,6 +18,8 @@ The dashboard is the first page after you sign in. It summarizes your finances f
 - **Insights for you** and **End of month forecast** (Personal and above). See [Insights and scores](/en/panduan/insight-dan-skor/).
 - **Recent Transactions**, **Expenses by Category**, **This month's budget**, and the health score further down.
 
+If there is no income or expense at all yet, you also see a **Record your first transaction** card with **Record an expense** and **Record income** buttons. It goes away once there is one record.
+
 ## What you can do
 
 1. **Change the period** with the month picker at the top (for example "September 2026"). Every card follows that month.

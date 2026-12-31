@@ -18,6 +18,10 @@ Every new account gets a **14-day trial** with no card. After verification (or w
 All Vaulty emails go to the address registered on your account. If the verification email does not arrive, check your spam folder, then request a new one from the login page.
 :::
 
+### Reminder emails to start recording
+
+If no income or expense has been recorded yet, Vaulty sends up to two reminder emails, about 1 day and 3 days after your email is verified. Sample data does not count as a record. Once there is a record, no more reminders are sent. Each email has a link to stop them.
+
 ## Log in
 
 Log in with your email or username and password, or the Google button. If you turned on [two-step verification](#account-security), you are also asked for a code from your authenticator app.

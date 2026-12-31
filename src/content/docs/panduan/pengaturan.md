@@ -94,6 +94,27 @@ Di **Notifikasi Email**, pilih **Ringkasan email**: **Mati** (bawaan), **Minggua
 
 Pemilik dan admin bisa membuka **Backup data**, lalu klik **Unduh backup (JSON)**. Berkasnya memuat transaksi, rekening, anggaran, tagihan, tabungan, utang, dan catatan lain yang bisa kamu buka di paketmu. Berkas unggahan tidak ikut, unduh sebagai ZIP dari halaman Dokumen. Backup ini tidak dienkripsi, jadi simpan di tempat yang aman.
 
+### Memulihkan dari berkas backup
+
+Pemulihan **mengganti semua catatan di organisasi** dengan isi berkas backup, termasuk catatan yang dibuat anggota lain. Isinya tidak digabung dengan catatan yang ada sekarang. Hanya pemilik dan admin yang bisa melakukannya.
+
+1. Di **Backup data**, klik **Pulihkan dari backup** dan pilih berkas JSON dari Vaulty (paling besar **5 MB**).
+2. Periksa ringkasannya: tanggal backup, rentang transaksi, jumlah catatan, dan bagian **Yang akan hilang**.
+3. Ketik **PULIHKAN**, lalu klik **Ganti semua dan pulihkan**.
+4. Vaulty mengunduh backup catatanmu yang sekarang lebih dulu, baru mengganti isinya. Jangan tutup halaman sampai selesai. Pastikan berkas unduhan itu tersimpan. Kalau ternyata salah pilih, pulihkan dari berkas tersebut.
+5. Klik **Buka Dashboard**.
+
+Yang terjadi pada berkas unggahan:
+
+- **Foto struk dihapus permanen** dan tidak ada di backup JSON. Kalau masih perlu, klik **Unduh semua berkas (ZIP)** di dialog yang sama sebelum memulihkan.
+- **Dokumen keluarga dan arsip mutasi rekening tetap ada.** Tautan dokumen ke aset atau tagihan dilepas, jadi hubungkan lagi kalau perlu. Arsip mutasi hanya muncul lagi kalau rekeningnya ada di berkas backup.
+
+Batas paket tetap berlaku. Di paket Gratis, berkas yang berisi tabungan, target, tagihan, utang, atau aset kripto ditolak. Begitu juga berkas dengan lebih dari 50 transaksi atau 3 kategori anggaran dalam satu bulan. Kalau ditolak, catatanmu yang sekarang tidak berubah.
+
+Kalau kamu pernah memakai paket yang lebih tinggi, tabungan, tagihan, atau utang yang sekarang terkunci ikut terhapus saat pemulihan. Data itu juga tidak ada di backup yang diunduh otomatis.
+
+Kalau koneksi terputus saat pemulihan berjalan, muat ulang halaman dan periksa catatanmu dulu sebelum mencoba lagi.
+
 ## Akses dukungan
 
 ![Bagian Akses dukungan di Pengaturan](../../../assets/screens/id/settings-support.webp)

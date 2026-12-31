@@ -18,6 +18,8 @@ Dashboard adalah halaman pertama setelah masuk. Isinya ringkasan keuangan untuk 
 - **Insight untuk kamu** dan **Prakiraan saldo akhir bulan** (Personal ke atas). Lihat [Insight dan skor](/panduan/insight-dan-skor/).
 - **Transaksi Terbaru**, **Pengeluaran per Kategori**, **Anggaran bulan ini**, dan skor kesehatan di bagian bawah.
 
+Kalau belum ada pemasukan atau pengeluaran sama sekali, ada juga kartu **Catat transaksi pertamamu** dengan tombol **Catat pengeluaran** dan **Catat pemasukan**. Kartu itu hilang setelah ada satu catatan.
+
 ## Yang bisa kamu lakukan
 
 1. **Ganti periode** lewat pemilih bulan di bagian atas (misalnya "September 2026"). Semua kartu mengikuti bulan itu.
