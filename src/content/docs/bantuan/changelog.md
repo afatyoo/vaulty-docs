@@ -8,6 +8,7 @@ sidebar:
 ## 2 Januari 2027
 
 **Baru**
+- **Langsung mencatat saat pertama masuk.** Pengguna baru mencatat satu pengeluaran di langkah pertama, sebelum memilih paket. Cukup isi jumlah dan kategori. Lihat [langkahnya](/mulai/onboarding-dan-tur/).
 - **Pengingat kalau kamu berhenti mencatat.** Mulai 18 Januari 2027, satu email setelah 14 hari tanpa catatan baru dan satu lagi setelah 30 hari. Tiap email punya tautan untuk menghentikannya. Lihat [aturannya](/mulai/daftar-dan-masuk/#email-pengingat-mencatat).
 
 ## 31 Desember 2026
