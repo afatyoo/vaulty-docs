@@ -5,6 +5,11 @@ sidebar:
   order: 4
 ---
 
+## January 2, 2027
+
+**New**
+- **Reminders when you stop recording.** From January 18, 2027, one email after 14 days without a new record and one more after 30 days. Each email has a link to stop them. See [how it works](/en/mulai/daftar-dan-masuk/#reminder-emails-to-start-recording).
+
 ## December 31, 2026
 
 **New**
