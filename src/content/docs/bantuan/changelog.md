@@ -5,6 +5,11 @@ sidebar:
   order: 4
 ---
 
+## 2 Januari 2027
+
+**Baru**
+- **Pengingat kalau kamu berhenti mencatat.** Mulai 18 Januari 2027, satu email setelah 14 hari tanpa catatan baru dan satu lagi setelah 30 hari. Tiap email punya tautan untuk menghentikannya. Lihat [aturannya](/mulai/daftar-dan-masuk/#email-pengingat-mencatat).
+
 ## 31 Desember 2026
 
 **Baru**

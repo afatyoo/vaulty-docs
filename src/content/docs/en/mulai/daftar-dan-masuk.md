@@ -22,6 +22,8 @@ All Vaulty emails go to the address registered on your account. If the verificat
 
 If no income or expense has been recorded yet, Vaulty sends up to two reminder emails, about 1 day and 3 days after your email is verified. Sample data does not count as a record. Once there is a record, no more reminders are sent. Each email has a link to stop them.
 
+From January 18, 2027, Vaulty also sends reminders if you stop recording: one email after 14 days without a new record, and one more after 30 days. Records added by other members of the same organization count too. If you start again and then stop, the next reminder comes at least 60 days after the last email. If you already got the new account reminders and have never recorded anything, this reminder is not sent. The stop link covers both kinds of reminder, and you can reply to the email.
+
 ## Log in
 
 Log in with your email or username and password, or the Google button. If you turned on [two-step verification](#account-security), you are also asked for a code from your authenticator app.

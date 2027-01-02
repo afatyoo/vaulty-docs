@@ -22,6 +22,8 @@ Semua email dari Vaulty dikirim ke alamat yang terdaftar di akunmu. Kalau email 
 
 Kalau belum ada pemasukan atau pengeluaran yang dicatat, Vaulty mengirim paling banyak dua email pengingat, sekitar 1 hari dan 3 hari setelah emailmu terverifikasi. Data contoh tidak dihitung sebagai catatan. Setelah ada catatan, pengingatnya tidak dikirim lagi. Tiap email punya tautan untuk menghentikannya.
 
+Mulai 18 Januari 2027, Vaulty juga mengirim pengingat kalau kamu berhenti mencatat: satu email setelah 14 hari tanpa catatan baru, dan satu lagi setelah 30 hari. Catatan anggota lain di organisasi yang sama ikut dihitung. Kalau kamu mencatat lagi lalu berhenti lagi, pengingat berikutnya paling cepat datang 60 hari setelah email terakhir. Kalau kamu sudah menerima pengingat untuk akun baru dan belum pernah mencatat, pengingat ini tidak dikirim. Tautan berhentinya berlaku untuk kedua jenis pengingat, dan emailnya bisa kamu balas.
+
 ## Masuk
 
 Masuk memakai email atau username dan password, atau tombol Google. Kalau kamu mengaktifkan [verifikasi dua langkah](#keamanan-akun), kamu juga diminta kode dari aplikasi authenticator.
