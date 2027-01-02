@@ -1,23 +1,24 @@
 ---
 title: "Onboarding and product tour"
-description: "The first five steps and the tour that explains each menu."
+description: "The first four steps and the tour that explains each menu."
 sidebar: 
   order: 3
 ---
 
 ## Onboarding
 
-The first time you sign in you go through five short steps:
+The first time you sign in you go through four short steps:
 
-1. **Welcome.**
+1. **First record.** Enter the amount, pick a category, and save. The description is optional, and the payment method is already set to Cash. Choose the recording currency next to the amount. To start with money coming in, choose **Record income instead**.
 2. **Choose a plan.** A 14-day Personal trial, the Free plan, or a paid plan right away. You can change it later.
-3. **Workspace.** Workspace name, recording currency, and language. The recording currency can be changed later in Settings (organization owner only), and old data converts automatically.
-4. **First transaction.** Use sample data, or skip.
-5. **Done.** A confirmation screen with a button to the dashboard.
+3. **Your workspace.** Name, recording currency, and language. The recording currency can be changed later in Settings (organization owner only), and old data converts automatically.
+4. **Done.** A confirmation screen with a button to the dashboard.
 
-Every step can be skipped with the button at the top right.
+After the first record is saved, you can continue the setup or choose **Go to the Dashboard**.
 
-If you skip the first transaction, the Dashboard shows a **Record your first transaction** card. The card goes away once there is one income or expense. Sample data does not count. Vaulty may also send [reminder emails](/en/mulai/daftar-dan-masuk/#reminder-emails-to-start-recording).
+Every step can be skipped with the button at the top right. If you skip the first record, the last step offers it once more, along with the option to install sample data.
+
+While there are no records, the Dashboard shows a **Record your first transaction** card. The card goes away once there is one income or expense. Sample data does not count. Vaulty may also send [reminder emails](/en/mulai/daftar-dan-masuk/#reminder-emails-to-start-recording).
 
 ## Product tour
 
@@ -33,10 +34,6 @@ The tour **fits your plan**: pages outside your plan are skipped, and at the end
 Open the account menu (the avatar at the top right on a computer, or the menu on a phone) and choose **Product tour**.
 
 ## What it looks like
-
-Step 1, welcome:
-
-![Onboarding welcome step](../../../../assets/screens/en/onboarding-1-welcome.webp)
 
 Step 2, choose a plan. Click **See features** to open each plan's details:
 

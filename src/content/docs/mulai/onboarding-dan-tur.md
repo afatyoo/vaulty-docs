@@ -1,23 +1,24 @@
 ---
 title: "Onboarding dan tur produk"
-description: "Lima langkah pertama dan tur yang menjelaskan tiap menu."
+description: "Empat langkah pertama dan tur yang menjelaskan tiap menu."
 sidebar: 
   order: 3
 ---
 
 ## Onboarding
 
-Saat pertama kali masuk, kamu melewati lima langkah singkat:
+Saat pertama kali masuk, kamu melewati empat langkah singkat:
 
-1. **Selamat datang.**
+1. **Catatan pertama.** Isi jumlahnya, pilih kategori, lalu simpan. Keterangan boleh dikosongkan, dan cara bayarnya sudah terisi Cash. Mata uang pencatatan dipilih di sebelah jumlah. Kalau mau mulai dari uang masuk, pilih **Catat pemasukan saja**.
 2. **Pilih paket.** Trial Personal 14 hari, paket Gratis, atau langsung berbayar. Bisa diganti nanti.
-3. **Workspace.** Nama workspace, mata uang pencatatan, dan bahasa. Mata uang pencatatan boleh diganti nanti lewat Pengaturan (khusus pemilik organisasi), dan data lama otomatis dikonversi.
-4. **Transaksi pertama.** Bisa memakai data contoh, atau dilewati.
-5. **Selesai.** Layar konfirmasi dengan tombol ke dashboard.
+3. **Ruang keuanganmu.** Nama, mata uang pencatatan, dan bahasa. Mata uang pencatatan boleh diganti nanti lewat Pengaturan (khusus pemilik organisasi), dan data lama otomatis dikonversi.
+4. **Selesai.** Layar konfirmasi dengan tombol ke dashboard.
 
-Semua langkah bisa dilewati lewat tombol di pojok kanan atas.
+Setelah catatan pertama tersimpan, kamu bisa lanjut mengatur akun atau memilih **Langsung ke Dashboard**.
 
-Kalau langkah transaksi pertama dilewati, Dashboard menampilkan kartu **Catat transaksi pertamamu**. Kartu itu hilang setelah ada satu pemasukan atau pengeluaran. Data contoh tidak dihitung. Vaulty juga bisa mengirim [email pengingat](/mulai/daftar-dan-masuk/#email-pengingat-mencatat).
+Semua langkah bisa dilewati lewat tombol di pojok kanan atas. Kalau catatan pertama dilewati, langkah terakhir menawarkannya sekali lagi, bersama pilihan memasang data contoh.
+
+Selama belum ada catatan, Dashboard menampilkan kartu **Catat transaksi pertamamu**. Kartu itu hilang setelah ada satu pemasukan atau pengeluaran. Data contoh tidak dihitung. Vaulty juga bisa mengirim [email pengingat](/mulai/daftar-dan-masuk/#email-pengingat-mencatat).
 
 ## Tur produk
 
@@ -33,10 +34,6 @@ Tur **menyesuaikan paketmu**: halaman yang tidak termasuk paketmu dilewati, dan 
 Buka menu akun (avatar di pojok kanan atas di komputer, atau menu di ponsel), lalu pilih **Tur produk**.
 
 ## Tampilan
-
-Langkah 1, selamat datang:
-
-![Onboarding langkah selamat datang](../../../assets/screens/id/onboarding-1-welcome.webp)
 
 Langkah 2, pilih paket. Klik **Lihat fitur** untuk membuka rincian tiap paket:
 
